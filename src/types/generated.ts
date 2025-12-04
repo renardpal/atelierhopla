@@ -682,7 +682,8 @@ export type ThemeStyle = BaseContentObject & {
     onSecondary?: string;
     complementary?: string;
     onComplementary?: string;
-    fontBody: '"DM Mono", monospace' | '"Azeret Mono", monospace';
+    fontBody: '"DM Sans", sans-serif';
+    fontHeading: '"Alegreya", serif';
     headingWeight?: 'normal' | 'medium';
     headingCase?: 'none' | 'lowercase' | 'capitalize' | 'uppercase';
 };

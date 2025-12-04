@@ -87,15 +87,15 @@ export const ThemeStyleModel: Model = {
             group: 'text-styles',
             options: [
                 {
-                    label: 'DM Mono',
-                    value: '"DM Mono", monospace'
+                    label: 'DM Sans',
+                    value: '"DM Sans", sans-serif'
                 },
                 {
-                    label: 'Azeret Mono',
-                    value: '"Azeret Mono", monospace'
+                    label: 'Alegreya',
+                    value: '"Alegreya", serif'
                 }
             ],
-            default: '"DM Mono", monospace',
+            default: '"Alegreya", serif',
             required: true
         },
         {

@@ -1,11 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,400;0,500;1,400;1,500&family=DM+Mono:ital,wght@0,400;0,500;1,400;1,500&display=swap')
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap')
 layer(base);
 
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
 
 @theme {
-    --font-body: var(--theme-font-body, Alegreya);
+    --font-body: var(--theme-font-body, "DM Sans");
+    --font-heading: var(--theme-font-heading, "Alegreya");
     --background-color-main: var(--theme-light);
     --background-color-inverse: var(--theme-on-light);
     --text-color-main: var(--theme-on-light);
@@ -25,16 +26,12 @@ layer(base);
         @apply flex flex-col grow;
     }
 
-    h1,
-    h2,
-    h3,
-    h4,
-    h5,
-    h6 {
-        @apply break-words;
-        line-height: 1.15;
+    h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-heading);
         font-weight: var(--theme-heading-weight);
         text-transform: var(--theme-heading-case);
+        line-height: 1.15;
+        @apply break-words;
     }
 
     b,

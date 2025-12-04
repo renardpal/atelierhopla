@@ -1,6 +1,6 @@
 ---
 type: ProjectLayout
-title: A very cool code project
+title: Argentique
 colors: colors-a
 date: '2021-10-15'
 client: Tirage argentique
