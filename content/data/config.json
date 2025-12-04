@@ -11,7 +11,8 @@
             {
                 "type": "Link",
                 "label": "Argentique",
-                "url": "/info"
+                "url": "/info",
+                "altText": "argentique"
             },
             {
                 "type": "Link",
