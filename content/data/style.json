@@ -1,16 +1,16 @@
 {
     "type": "ThemeStyle",
-    "light": "#ffffff",
+    "light": "#f2f3eb",
     "onLight": "#050806",
     "dark": "#000000",
     "onDark": "#FBFFF2",
-    "primary": "#0804F6",
+    "primary": "#67331c",
     "onPrimary": "#FBFFF2",
-    "secondary": "#FE491F",
+    "secondary": "#de5c00",
     "onSecondary": "#050806",
     "complementary": "#565862",
     "onComplementary": "#FBFFF2",
     "fontBody": "\"DM Mono\", monospace",
     "headingWeight": "400",
-    "headingCase": "uppercase"
+    "headingCase": "none"
 }
