@@ -10,6 +10,16 @@
         "primaryLinks": [
             {
                 "type": "Link",
+                "label": "Réalisations",
+                "altText": "",
+                "url": "/projects/works",
+                "showIcon": false,
+                "icon": "arrowRight",
+                "iconPosition": "right",
+                "elementId": ""
+            },
+            {
+                "type": "Link",
                 "label": "Argentique",
                 "url": "/projects/argentique",
                 "altText": "argentique"
@@ -18,16 +28,6 @@
                 "type": "Link",
                 "label": "FineArts",
                 "url": "/projects/finearts"
-            },
-            {
-                "type": "Link",
-                "label": "Réalisations",
-                "altText": "",
-                "url": "/projects/works",
-                "showIcon": false,
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "elementId": ""
             },
             {
                 "type": "Link",
