@@ -1,6 +1,6 @@
 ---
 type: ProjectLayout
-title: Another cool project
+title: Fac-similé
 colors: colors-a
 date: '2021-12-20'
 client: Awesome client

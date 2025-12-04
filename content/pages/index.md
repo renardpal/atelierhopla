@@ -1,6 +1,6 @@
 ---
 type: PageLayout
-title: Home
+title: Accueil
 colors: colors-a
 backgroundImage:
   type: BackgroundImage
@@ -8,7 +8,7 @@ backgroundImage:
   backgroundSize: cover
   backgroundPosition: center
   backgroundRepeat: no-repeat
-  opacity: 75
+  opacity: 100
 sections:
   - elementId: ''
     colors: colors-f
@@ -51,9 +51,9 @@ sections:
     showReadMoreLink: true
     variant: variant-b
     projects:
-      - content/pages/projects/project-two.md
-      - content/pages/projects/project-three.md
-      - content/pages/projects/project-one.md
+      - content/pages/projects/argentique.md
+      - content/pages/projects/fineart.md
+      - content/pages/projects/facsimile.md
     styles:
       self:
         height: auto
