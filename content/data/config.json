@@ -5,39 +5,57 @@
         "type": "Header",
         "headerVariant": "variant-c",
         "isSticky": false,
-        "title": "Personal",
+        "title": "Accueil",
         "isTitleVisible": true,
         "primaryLinks": [
             {
                 "type": "Link",
-                "label": "Info",
-                "url": "/info"
+                "label": "Réalisations",
+                "altText": "",
+                "url": "/projects/works",
+                "showIcon": false,
+                "icon": "arrowRight",
+                "iconPosition": "right",
+                "elementId": ""
             },
             {
                 "type": "Link",
-                "label": "Projects",
-                "url": "/projects"
+                "label": "Argentique",
+                "url": "/projects/argentique",
+                "altText": "argentique"
             },
             {
                 "type": "Link",
-                "label": "Blog",
-                "url": "/blog"
+                "label": "FineArts",
+                "url": "/projects/finearts"
+            },
+            {
+                "type": "Link",
+                "label": "Fac-Similé",
+                "altText": "",
+                "url": "/projects/facsimile",
+                "showIcon": false,
+                "icon": "arrowRight",
+                "iconPosition": "right",
+                "elementId": ""
             }
         ],
         "socialLinks": [
             {
                 "type": "Social",
-                "altText": "Twitter",
-                "label": "Twitter",
-                "url": "https://twitter.com/netlify",
-                "icon": "twitter"
+                "label": "Linkedin",
+                "altText": "",
+                "url": "/",
+                "icon": "linkedin",
+                "elementId": ""
             },
             {
                 "type": "Social",
-                "altText": "GitHub",
-                "label": "GitHub",
-                "url": "https://github.com/netlify-templates",
-                "icon": "github"
+                "label": "Instagram",
+                "altText": "",
+                "url": "/",
+                "icon": "instagram",
+                "elementId": ""
             }
         ],
         "styles": {
