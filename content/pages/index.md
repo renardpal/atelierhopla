@@ -9,13 +9,28 @@ backgroundImage:
   backgroundPosition: center
   backgroundRepeat: no-repeat
   opacity: 100
+
 sections:
+  # ================================
+  #          HERO SECTION
+  # ================================
   - elementId: ''
     colors: colors-f
     backgroundSize: full
+    type: HeroSection
+
+    # --- LOGO AU-DESSUS DU TITRE ---
+    media:
+      type: ImageBlock
+      url: /images/logo_hopla.svg
+      altText: Logo Atelier Hopla
+      className: 'w-48 mx-auto'
+
     title: Atelier Hopla
+
     subtitle: >-
       Tirage de vos photographies et expositions en Bourgogne.
+
     styles:
       self:
         height: auto
@@ -26,14 +41,21 @@ sections:
           - ml-0
           - mr-0
         padding:
-          - pt-36
-          - pb-48
+          - pt-24
+          - pb-24
           - pl-4
           - pr-4
-        flexDirection: row-reverse
-        textAlign: left
-    type: HeroSection
+
+        # --- SUPER IMPORTANT ---
+        # Permet de placer le logo au-dessus du titre
+        flexDirection: col
+        textAlign: center
+
     actions: []
+
+  # ================================
+  #       FEATURED PROJECTS
+  # ================================
   - colors: colors-f
     type: FeaturedProjectsSection
     elementId: ''
@@ -57,6 +79,10 @@ sections:
           - pr-4
         textAlign: left
     subtitle: Services
+
+  # ================================
+  #         FEATURED POSTS
+  # ================================
   - type: FeaturedPostsSection
     elementId: ''
     colors: colors-f
@@ -84,10 +110,14 @@ sections:
           - pl-4
           - pr-4
         textAlign: left
+
+  # ================================
+  #         CONTACT SECTION
+  # ================================
   - type: ContactSection
     colors: colors-f
     backgroundSize: full
-    title: "Got an interesting project? Tell me more...\U0001F4AC"
+    title: 'Got an interesting project? Tell me more...💬'
     form:
       type: FormBlock
       elementId: sign-up-form
@@ -125,7 +155,7 @@ sections:
           isRequired: false
           width: full
           type: CheckboxFormControl
-      submitLabel: "Submit \U0001F680"
+      submitLabel: 'Submit 🚀'
       styles:
         self:
           textAlign: center

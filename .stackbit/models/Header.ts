@@ -32,7 +32,7 @@ export const HeaderModel: Model = {
             models: ['ImageBlock'],
             default: {
                 type: 'ImageBlock',
-                url: 'https://assets.stackbit.com/components/images/default/default-image.png',
+                url: 'images/logo_hopla.svg',
                 altText: 'Your logo image',
                 caption: ''
             }
