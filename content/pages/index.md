@@ -15,7 +15,7 @@ sections:
     backgroundSize: full
     title: Atelier Hopla
     subtitle: >-
-      Tirage photos de vos  expositions en Bourgogne.
+      Tirage de vos photographies et expositions en Bourgogne.
     styles:
       self:
         height: auto
@@ -37,10 +37,6 @@ sections:
   - colors: colors-f
     type: FeaturedProjectsSection
     elementId: ''
-    actions:
-      - type: Link
-        label: See all projects
-        url: /projects
     showDate: false
     showDescription: true
     showFeaturedImage: true
@@ -60,7 +56,7 @@ sections:
           - pl-4
           - pr-4
         textAlign: left
-    subtitle: Projects
+    subtitle: Services
   - type: FeaturedPostsSection
     elementId: ''
     colors: colors-f

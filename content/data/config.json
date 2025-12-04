@@ -11,7 +11,7 @@
             {
                 "type": "Link",
                 "label": "Réalisations",
-                "altText": "",
+                "altText": "réalisations",
                 "url": "/projects/works",
                 "showIcon": false,
                 "icon": "arrowRight",
@@ -20,14 +20,16 @@
             },
             {
                 "type": "Link",
-                "label": "Argentique",
+                "label": "Tirage argentique",
                 "url": "/projects/argentique",
                 "altText": "argentique"
             },
             {
                 "type": "Link",
-                "label": "FineArts",
-                "url": "/projects/finearts"
+                "label": "Fine Arts",
+                "url": "/projects/fineart",
+                "altText": "fine arts"
+
             },
             {
                 "type": "Link",
@@ -69,40 +71,41 @@
         "primaryLinks": [
             {
                 "type": "Link",
-                "label": "Info",
+                "label": "Parcours",
                 "url": "/info",
                 "altText": ""
             },
             {
                 "type": "Link",
-                "label": "Contact",
-                "url": "mailto:thisismyemail.@myemail.me",
-                "altText": ""
+                "label": "Services",
+                "url": "/projects",
+                "altText": "services"
             },
             {
                 "type": "Link",
-                "label": "Blog",
+                "label": "Actualités",
                 "url": "/blog",
                 "altText": ""
             },
             {
                 "type": "Link",
-                "label": "GitHub",
-                "url": "https://github.com/netlify-templates",
-                "altText": "Netlify templates"
+                "label": "Contact",
+                "url": "mailto:contact@atelierhopla.fr",
+                "altText": ""
             }
+
         ],
         "contacts": {
             "type": "ContactBlock",
-            "title": "Contact details",
-            "phoneNumber": "850-123-5021",
+            "title": "Contact",
+            "phoneNumber": "0685265925",
             "phoneAltText": "My phone number",
-            "email": "thisismyemail.@myemail.me",
+            "email": "contact@atelierhopla.fr",
             "emailAltText": "My email",
-            "address": "312 Lovely Street, Brooklyn, NY, 123456",
+            "address": "3 rue de la Coulmière, 89420 Marmeaux",
             "addressAltText": "My address"
         },
-        "copyrightText": "Powered by [Netlify](https://www.netlify.com/)",
+        "copyrightText": "Tous les contenus sont la propriété d'Atelier Hopla sauf autres mentions",
         "styles": {
             "self": {
                 "width": "narrow",

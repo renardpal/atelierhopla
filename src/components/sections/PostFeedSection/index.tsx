@@ -77,7 +77,7 @@ function PostGrid(props) {
             })}
         >
             {posts.map((post, index) => (
-                <Link key={index} href={post} className="block max-w-3xl pb-10 border-b border-current group">
+                <Link key={index} href={post} className="block max-w-3xl pb-10">
                     {showFeaturedImage && post.featuredImage && (
                         <div className="w-full mb-6 overflow-hidden aspect-3/2">
                             <ImageBlock
@@ -130,7 +130,7 @@ function PostList(props) {
             })}
         >
             {posts.map((post, index) => (
-                <Link key={index} href={post} className="block pb-10 border-b border-current group md:pb-12 md:px-4">
+                <Link key={index} href={post} className="block pb-10 group md:pb-12 md:px-4">
                     <div className="flex flex-col gap-8 md:flex-row md:items-center">
                         {showFeaturedImage && post.featuredImage && (
                             <div className="md:shrink-0 md:self-stretch md:w-48">

@@ -76,7 +76,7 @@ function ProjectGrid(props) {
             })}
         >
             {projects.map((project, index) => (
-                <Link key={index} href={project} className="block max-w-3xl pb-10 border-b border-current group">
+                <Link key={index} href={project} className="block max-w-3xl pb-10 group">
                     {showFeaturedImage && project.featuredImage && (
                         <div className="w-full mb-6 overflow-hidden aspect-3/2">
                             <ImageBlock
@@ -126,7 +126,7 @@ function ProjectList(props) {
             })}
         >
             {projects.map((project, index) => (
-                <Link key={index} href={project} className="block pb-10 border-b border-current group md:pb-12 md:px-4">
+                <Link key={index} href={project} className="block pb-10 group md:pb-12 md:px-4">
                     <div className="flex flex-col gap-8 md:flex-row md:items-center">
                         {showFeaturedImage && project.featuredImage && (
                             <div className="md:shrink-0 md:self-stretch md:w-48">
