@@ -1,11 +1,18 @@
 ---
 type: PageLayout
-title: Home
+title: Accueil
 colors: colors-a
+backgroundImage:
+  type: BackgroundImage
+  url: /images/bg1.jpg
+  backgroundSize: cover
+  backgroundPosition: center
+  backgroundRepeat: no-repeat
+  opacity: 100
 sections:
   - elementId: ''
     colors: colors-f
-    backgroundSize: inset
+    backgroundSize: full
     title: Atelier Hopla
     subtitle: >-
       This is my info—I’m sharing it all this with ya’ll to impress you with all
@@ -42,9 +49,9 @@ sections:
     showReadMoreLink: true
     variant: variant-b
     projects:
-      - content/pages/projects/project-two.md
-      - content/pages/projects/project-three.md
-      - content/pages/projects/project-one.md
+      - content/pages/projects/argentique.md
+      - content/pages/projects/fineart.md
+      - content/pages/projects/facsimile.md
     styles:
       self:
         height: auto
