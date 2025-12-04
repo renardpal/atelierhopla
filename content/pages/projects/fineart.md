@@ -1,8 +1,8 @@
 ---
 type: ProjectLayout
-title: A very cool code project
+title: Fine Art
 colors: colors-a
-date: '2021-10-15'
+date: '2022-01-22'
 client: Awesome client
 description: >-
   It’s hard to imagine that I’ve that I wrote all this code by myself, probably
@@ -10,7 +10,7 @@ description: >-
   most of the time.
 media:
   type: ImageBlock
-  url: /images/bg1.jpg
+  url: /images/bg3.jpg
   altText: Project image
 ---
 

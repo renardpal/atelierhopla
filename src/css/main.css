@@ -5,7 +5,7 @@ layer(base);
 @plugin '@tailwindcss/typography';
 
 @theme {
-    --font-body: var(--theme-font-body, monospace);
+    --font-body: var(--theme-font-body, Alegreya);
     --background-color-main: var(--theme-light);
     --background-color-inverse: var(--theme-on-light);
     --text-color-main: var(--theme-on-light);
@@ -45,8 +45,8 @@ layer(base);
     select {
         @apply bg-no-repeat appearance-none cursor-pointer;
         background-image:
-            linear-gradient(45deg, transparent 10%, currentColor 0),
-            linear-gradient(135deg, currentColor 10%, transparent 0);
+            linear-gradient(45deg, transparent 50%, currentColor 0),
+            linear-gradient(135deg, currentColor 50%, transparent 0);
         background-position:
             calc(100% - 18px) calc(1px + 50%),
             calc(100% - 12px) calc(1px + 50%);
