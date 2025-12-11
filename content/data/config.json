@@ -90,7 +90,7 @@
             {
                 "type": "Link",
                 "label": "Contact",
-                "url": "mailto:contact@atelierhopla.fr",
+                "url": "mailto:contact@hoplalab.fr",
                 "altText": ""
             }
 
@@ -100,12 +100,12 @@
             "title": "Contact",
             "phoneNumber": "0685265925",
             "phoneAltText": "My phone number",
-            "email": "contact@atelierhopla.fr",
+            "email": "contact@hoplalab.fr",
             "emailAltText": "My email",
             "address": "3 rue de la Coulmière, 89420 Marmeaux",
             "addressAltText": "My address"
         },
-        "copyrightText": "Tous les contenus sont la propriété d'Atelier Hopla sauf autres mentions",
+        "copyrightText": "Tous les contenus sont la propriété de Hopla Lab sauf autres mentions",
         "styles": {
             "self": {
                 "width": "narrow",

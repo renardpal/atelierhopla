@@ -23,10 +23,10 @@ sections:
     media:
       type: ImageBlock
       url: /images/logo_hopla.svg
-      altText: Logo Atelier Hopla
+      altText: Logo Hopla Lab
       className: 'w-48 mx-auto'
 
-    title: Atelier Hopla
+    title: Hopla Lab
 
     subtitle: >-
       Tirage de vos photographies et expositions en Bourgogne.
