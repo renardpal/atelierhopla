@@ -123,16 +123,16 @@ sections:
       elementId: sign-up-form
       fields:
         - name: firstName
-          label: First Name
+          label: Votre prénom
           hideLabel: true
-          placeholder: First Name
+          placeholder: Prénom
           isRequired: true
           width: 1/2
           type: TextFormControl
         - name: lastName
-          label: Last Name
+          label: Nom
           hideLabel: true
-          placeholder: Last Name
+          placeholder: Nom
           isRequired: false
           width: 1/2
           type: TextFormControl
@@ -143,13 +143,6 @@ sections:
           isRequired: true
           width: 1/2
           type: EmailFormControl
-        - name: address
-          label: Address
-          hideLabel: true
-          placeholder: Address
-          isRequired: true
-          width: 1/2
-          type: TextFormControl
         - name: updatesConsent
           label: Sign me up to recieve updates
           isRequired: false
@@ -169,8 +162,8 @@ sections:
           - ml-0
           - mr-0
         padding:
-          - pt-24
-          - pb-24
+          - pt-12
+          - pb-12
           - pr-4
           - pl-4
         flexDirection: row

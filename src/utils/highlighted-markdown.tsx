@@ -1,26 +1,28 @@
 "use client";
 
+import dynamic from "next/dynamic";
 
-// PrismLight is a default export in ESM
-import PrismLight from "react-syntax-highlighter/dist/esm/prism-light";
+// Load PrismLight only on the client
+const PrismLight = dynamic(
+  () => import("react-syntax-highlighter/dist/esm/prism-light"),
+  { ssr: false }
+);
 
-// languages
-import css from "react-syntax-highlighter/dist/esm/languages/prism/css";
-import js from "react-syntax-highlighter/dist/esm/languages/prism/javascript";
+// Load languages & theme also dynamically to avoid SSR issues
+const loadLanguages = async () => {
+  const [{ default: css }, { default: js }] = await Promise.all([
+    import("react-syntax-highlighter/dist/esm/languages/prism/css"),
+    import("react-syntax-highlighter/dist/esm/languages/prism/javascript"),
+  ]);
 
-// theme
-import { funky } from "react-syntax-highlighter/dist/esm/styles/prism";
-
-// register languages
-PrismLight.registerLanguage("javascript", js);
-PrismLight.registerLanguage("css", css);
-
-type CodeBlockProps = {
-  className?: string;
-  children: string; // 👈 FIX: SyntaxHighlighter requires a string
+  const Prism = (await import("react-syntax-highlighter/dist/esm/prism-light")).default;
+  Prism.registerLanguage("css", css);
+  Prism.registerLanguage("javascript", js);
 };
 
-const CodeBlock = ({ className, children }: CodeBlockProps) => {
+loadLanguages();
+
+const CodeBlock = ({ className, children }) => {
   let lang = "text";
 
   if (className && className.startsWith("lang-")) {
@@ -28,21 +30,19 @@ const CodeBlock = ({ className, children }: CodeBlockProps) => {
   }
 
   return (
-    <PrismLight language={lang} style={funky} wrapLongLines>
+    <PrismLight
+      language={lang}
+      style={require("react-syntax-highlighter/dist/esm/styles/prism").funky}
+      wrapLongLines
+    >
       {children}
     </PrismLight>
   );
 };
 
-// markdown-to-jsx wraps code blocks as <pre><code/>
-type HighlightedPreBlockProps = {
-  children: any;
-};
-
-export default function HighlightedPreBlock({ children, ...rest }: HighlightedPreBlockProps) {
+export default function HighlightedPreBlock({ children, ...rest }) {
   if (children?.type === "code") {
     return <CodeBlock {...children.props} />;
   }
-
   return <pre {...rest}>{children}</pre>;
 }
