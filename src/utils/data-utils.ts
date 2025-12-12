@@ -1,12 +1,16 @@
 export type VisitorFunction = (value: any) => any;
 
-export function deepMapObject(value: any, visitorFn: VisitorFunction) {
-    // Protection contre null / undefined
+export function deepMapObject(value: any, visitorFn: VisitorFunction): any {
+    // Protection contre null ou undefined
     if (value === null || value === undefined) return value;
 
+    // Gestion des tableaux
     if (Array.isArray(value)) {
-        value = value.map((e) => deepMapObject(e, visitorFn));
-    } else if (typeof value === 'object') {
+        return value.map((e) => deepMapObject(e, visitorFn));
+    }
+
+    // Gestion des objets (et pas null !)
+    if (typeof value === 'object' && value !== null) {
         const newObject: any = {};
         for (const [k, v] of Object.entries(value)) {
             newObject[k] = deepMapObject(v, visitorFn);
@@ -14,5 +18,6 @@ export function deepMapObject(value: any, visitorFn: VisitorFunction) {
         value = newObject;
     }
 
+    // Appel de la fonction visiteur
     return visitorFn(value);
 }
