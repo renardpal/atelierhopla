@@ -1,18 +1,27 @@
-import dynamic from "next/dynamic";
+import { PrismLight as SyntaxHighlighter } from 'react-syntax-highlighter';
+import css from 'react-syntax-highlighter/dist/cjs/languages/prism/css';
+import js from 'react-syntax-highlighter/dist/cjs/languages/prism/javascript';
+import { funky } from 'react-syntax-highlighter/dist/cjs/styles/prism';
 
-// Dynamic import pour Netlify / SSR
-const CodeBlock = dynamic(() => import("./CodeBlock.client"), { ssr: false });
+SyntaxHighlighter.registerLanguage('javascript', js);
+SyntaxHighlighter.registerLanguage('css', css);
 
-type HighlightedPreBlockProps = {
-  children: any;
+const CodeBlock = ({ className, children }) => {
+    let lang = 'text'; // default monospaced text
+    if (className && className.startsWith('lang-')) {
+        lang = className.replace('lang-', '');
+    }
+    return (
+        <SyntaxHighlighter language={lang} style={funky} wrapLongLines>
+            {children}
+        </SyntaxHighlighter>
+    );
 };
 
-export default function HighlightedPreBlock({ children, ...rest }: HighlightedPreBlockProps) {
-  if (children?.type === "code") {
-    const language = children.props.className?.replace("lang-", "") || "text";
-    const value = children.props.children || "";
-    return <CodeBlock language={language} value={value} />;
-  }
-
-  return <pre {...rest}>{children}</pre>;
+// markdown-to-jsx uses <pre><code/></pre> for code blocks.
+export default function HighlightedPreBlock({ children, ...rest }) {
+    if ('type' in children && children['type'] === 'code') {
+        return CodeBlock(children['props']);
+    }
+    return <pre {...rest}>{children}</pre>;
 }
