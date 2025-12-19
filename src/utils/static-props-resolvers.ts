@@ -1,5 +1,5 @@
-import { ConfigModel } from '.stackbit/models/Config';
-import { ThemeStyleModel } from '.stackbit/models/ThemeStyle';
+/* import { ConfigModel } from '.stackbit/models/Config';
+import { ThemeStyleModel } from '.stackbit/models/ThemeStyle'; */
 import {
     Config,
     ContentObject,

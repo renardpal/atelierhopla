@@ -1,5 +1,4 @@
 // src/utils/content.ts
-
 import { PAGE_MODEL_NAMES, PageModelType } from '@/types/generated';
 import frontmatter from 'front-matter';
 import fs from 'fs';
@@ -8,19 +7,26 @@ import path from 'path';
 
 const CONTENT_DIR = path.join(process.cwd(), 'content');
 
-// Récupérer tous les fichiers Markdown
 export function getAllContentFiles(): string[] {
   return glob.sync(`${CONTENT_DIR}/**/*.md`);
 }
 
-// Lire un fichier et extraire front-matter + contenu
-export function getContent(filePath: string) {
+export function getContent(filePath: string): PageModelType {
   const raw = fs.readFileSync(filePath, 'utf-8');
-  const { attributes, body } = frontmatter(raw);
-  return { attributes, body };
+  const { attributes, body } = frontmatter<{ modelName: string }>(raw);
+
+  // Vérification rapide pour s'assurer que c'est bien un PageModelType
+  if (!attributes || !attributes.modelName || !PAGE_MODEL_NAMES.includes(attributes.modelName)) {
+    throw new Error(`Fichier de contenu invalide: ${filePath}`);
+  }
+
+  // On caste en PageModelType
+  return {
+    ...attributes,
+    body,
+  } as PageModelType;
 }
 
-// Récupérer tout le contenu, filtré par PAGE_MODEL_NAMES si nécessaire
-export const allContent: PageModelType[] = getAllContentFiles()
-  .map(file => getContent(file))
-  .filter(content => content.attributes?.modelName && PAGE_MODEL_NAMES.includes(content.attributes.modelName));
+export const allContent: PageModelType[] = getAllContentFiles().map(file =>
+  getContent(file)
+);
