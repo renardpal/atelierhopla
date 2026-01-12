@@ -1,11 +1,11 @@
-import * as fs from 'fs';
-import path from 'path';
-import glob from 'glob';
-import frontmatter from 'front-matter';
 import { allModels } from '.stackbit/models';
 import * as types from '@/types';
-import { isDev } from './common';
 import { PAGE_MODEL_NAMES, PageModelType } from '@/types/generated';
+import frontmatter from 'front-matter';
+import * as fs from 'fs';
+import * as glob from 'glob';
+import path from 'path';
+import { isDev } from './common';
 
 const contentBaseDir = 'content';
 const pagesBaseDir = contentBaseDir + '/pages';
