@@ -21,14 +21,13 @@ sections:
     showCaption: true
     images:
       - type: ImageBlock
-        url: /images/provisoire/paysage.svg
-        altText: Photo à venir
-        caption: 'Photo à venir : tirage à l’agrandisseur'
+        url: /images/photos/heningsvoer.jpg
+        altText: 'Photographie de Tristan Happel : Heningsvoer, Norvège'
+        caption: 'Photographie de Tristan Happel : Heningsvoer, Norvège'
       - type: ImageBlock
-        url: /images/provisoire/paysage.svg
-        altText: Photo à venir
-        caption: 'Photo à venir : détail d’un tirage'
-
+        url: /images/photos/crimee.jpg
+        altText: 'Photographie de Tristan Happel : Crimée, Ukraine'
+        caption: 'Photographie de Tristan Happel : Crimée, Ukraine'
   - type: TextSection
     variant: variant-b
     title: Le travail
@@ -40,6 +39,11 @@ sections:
 
       *[Texte provisoire : comment se passe un tirage, de la planche-contact au tirage final.]*
 
+  - type: TextSection
+    variant: variant-b
+    title: La recherche
+    text: |
+      Tristan Happel étudie les possibilités de rendu des procédés monochromes, en particulier le développement lent (*stand development*). C’était le sujet de son mémoire de fin d’études, consultable sur demande.
   - type: TextSection
     variant: variant-b
     title: Papiers

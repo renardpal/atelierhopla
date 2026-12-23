@@ -14,7 +14,7 @@ npm run dev
 - `content/pages/` : une page par fichier. `tirages/argentique.md` donne l'adresse `/tirages/argentique/`.
 - `content/data/config.json` : menu, pied de page, coordonnées, réseaux sociaux.
 - `content/data/style.json` : couleurs et typographies.
-- `public/images/` : images. Celles du dossier `provisoire/` sont à remplacer par de vraies photos.
+- `public/images/` : images.
 
 Les textes entre crochets, les prix à `00 €` et les délais à `00 jours` sont provisoires.
 
