@@ -1,18 +1,18 @@
 import classNames from 'classnames';
 
 import ImageBlock from '@/components/molecules/ImageBlock';
-import type { ImageBlock as ImageBlockProps, MediaGallerySection as MediaGallerySectionProps } from '@/types';
+import { ContentObject } from '@/types';
 import { mapStylesToClassNames as mapStyles } from '@/utils/map-styles-to-class-names';
 import Section from '../Section';
 
 type MediaGalleryItemProps = {
-    image: ImageBlockProps;
+    image: ContentObject;
     showCaption: boolean;
     enableHover: boolean;
     aspectRatio: string;
 };
 
-export default function MediaGallerySection(props: MediaGallerySectionProps) {
+export default function MediaGallerySection(props) {
     const {
         elementId,
         colors,
@@ -109,7 +109,7 @@ function mapAspectRatioStyles(aspectRatio) {
 function mapColStyles(columns) {
     switch (columns) {
         case 2:
-            return 'grid-cols-2';
+            return 'sm:grid-cols-2';
         case 3:
             return 'grid-cols-2 sm:grid-cols-3';
         case 4:

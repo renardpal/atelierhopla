@@ -21,7 +21,7 @@ export default function Header(props) {
                 })}
             >
                 <Link href="#main" className="sr-only">
-                    Skip to main content
+                    Aller au contenu
                 </Link>
                 <HeaderVariants {...rest} />
             </div>
@@ -128,7 +128,7 @@ function MobileMenu(props) {
     return (
         <div className="ml-auto lg:hidden">
             <button
-                aria-label="Open Menu"
+                aria-label="Ouvrir le menu"
                 className="h-10 min-h-full p-4 text-lg border-l border-current focus:outline-hidden"
                 onClick={() => setIsMenuOpen(true)}
             >
@@ -140,7 +140,7 @@ function MobileMenu(props) {
                         <SiteLogoLink {...logoProps} />
                         <div className="border-l border-current">
                             <button
-                                aria-label="Close Menu"
+                                aria-label="Fermer le menu"
                                 className="h-10 min-h-full p-4 text-lg focus:outline-hidden"
                                 onClick={() => setIsMenuOpen(false)}
                             >

@@ -5,8 +5,8 @@ layer(base);
 @plugin '@tailwindcss/typography';
 
 @theme {
-    --font-body: var(--theme-font-body, "DM Sans");
-    --font-heading: var(--theme-font-heading, "Alegreya");
+    --font-body: var(--theme-font-body, 'DM Sans');
+    --font-heading: var(--theme-font-heading, 'Alegreya');
     --background-color-main: var(--theme-light);
     --background-color-inverse: var(--theme-on-light);
     --text-color-main: var(--theme-on-light);
@@ -26,7 +26,12 @@ layer(base);
         @apply flex flex-col grow;
     }
 
-    h1, h2, h3, h4, h5, h6 {
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
         font-family: var(--font-heading);
         font-weight: var(--theme-heading-weight);
         text-transform: var(--theme-heading-case);

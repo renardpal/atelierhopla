@@ -1,13 +1,12 @@
-import { Config, ContentObject, ThemeStyle } from './generated';
-
-export * from './base';
-export * from './generated';
-
-export type GlobalProps = {
-    site: Config;
-    theme: ThemeStyle;
+/** Bloc de contenu lu dans content/ : `type` indique le composant à utiliser. */
+export type ContentObject = {
+    type: string;
+    [field: string]: any;
 };
 
-export type PageComponentProps = ContentObject & {
-    global: GlobalProps;
+export type PageProps = ContentObject & {
+    global: {
+        site: ContentObject;
+        theme: ContentObject;
+    };
 };

@@ -1,3 +1,4 @@
+import { assetUrl } from '@/utils/asset-url';
 import { mapStylesToClassNames as mapStyles } from '@/utils/map-styles-to-class-names';
 import classNames from 'classnames';
 
@@ -19,7 +20,7 @@ export default function BackgroundImage(props) {
                 className
             )}
             style={{
-                backgroundImage: `url('${url}')`,
+                backgroundImage: `url('${assetUrl(url)}')`,
                 opacity: (opacity ?? 100) * 0.01
             }}
         />

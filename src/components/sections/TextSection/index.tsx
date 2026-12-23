@@ -1,6 +1,7 @@
 import classNames from 'classnames';
 import Markdown from 'markdown-to-jsx';
 
+import Link from '@/components/atoms/Link';
 import { mapStylesToClassNames as mapStyles } from '@/utils/map-styles-to-class-names';
 import Section from '../Section';
 
@@ -26,7 +27,7 @@ function TextOneCol(props) {
             {subtitle && <p className={classNames('text-xl sm:text-2xl', { 'mt-2': title })}>{subtitle}</p>}
             {text && (
                 <Markdown
-                    options={{ forceBlock: true, forceWrapper: true }}
+                    options={{ forceBlock: true, forceWrapper: true, overrides: { a: Link } }}
                     className={classNames('max-w-none prose sm:prose-lg', {
                         'mt-6': title || subtitle
                     })}
@@ -51,7 +52,7 @@ function TextTwoCol(props) {
             {text && (
                 <div className={classNames('w-full', { 'lg:flex-2': title || subtitle })}>
                     <Markdown
-                        options={{ forceBlock: true, forceWrapper: true }}
+                        options={{ forceBlock: true, forceWrapper: true, overrides: { a: Link } }}
                         className="prose max-w-none sm:prose-lg"
                     >
                         {text}
