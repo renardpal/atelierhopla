@@ -1,6 +1,7 @@
 {
     "type": "Config",
     "favicon": "/images/favicon.svg",
+    "titleSuffix": "Hopla Lab",
     "header": {
         "type": "Header",
         "headerVariant": "variant-c",
@@ -10,54 +11,42 @@
         "primaryLinks": [
             {
                 "type": "Link",
+                "label": "Tirages",
+                "url": "/tirages"
+            },
+            {
+                "type": "Link",
                 "label": "Réalisations",
-                "altText": "réalisations",
-                "url": "/projects/works",
-                "showIcon": false,
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "elementId": ""
+                "url": "/realisations"
             },
             {
                 "type": "Link",
-                "label": "Tirage argentique",
-                "url": "/projects/argentique",
-                "altText": "argentique"
+                "label": "Le labo",
+                "url": "/le-labo"
             },
             {
                 "type": "Link",
-                "label": "Fine Arts",
-                "url": "/projects/fineart",
-                "altText": "fine arts"
-
+                "label": "Tarifs et commande",
+                "url": "/tarifs"
             },
             {
                 "type": "Link",
-                "label": "Fac-Similé",
-                "altText": "",
-                "url": "/projects/facsimile",
-                "showIcon": false,
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "elementId": ""
+                "label": "Contact",
+                "url": "/contact"
             }
         ],
         "socialLinks": [
             {
                 "type": "Social",
-                "label": "Linkedin",
-                "altText": "",
-                "url": "/",
-                "icon": "linkedin",
-                "elementId": ""
+                "label": "LinkedIn",
+                "url": "https://www.linkedin.com/",
+                "icon": "linkedin"
             },
             {
                 "type": "Social",
                 "label": "Instagram",
-                "altText": "",
-                "url": "/",
-                "icon": "instagram",
-                "elementId": ""
+                "url": "https://www.instagram.com/",
+                "icon": "instagram"
             }
         ],
         "styles": {
@@ -71,50 +60,45 @@
         "primaryLinks": [
             {
                 "type": "Link",
-                "label": "Parcours",
-                "url": "/info",
-                "altText": ""
+                "label": "Argentique",
+                "url": "/tirages/argentique"
             },
             {
                 "type": "Link",
-                "label": "Services",
-                "url": "/projects",
-                "altText": "services"
+                "label": "Fine Art",
+                "url": "/tirages/fine-art"
             },
             {
                 "type": "Link",
-                "label": "Actualités",
-                "url": "/blog",
-                "altText": ""
+                "label": "Fac-similé",
+                "url": "/tirages/fac-simile"
             },
             {
                 "type": "Link",
                 "label": "Contact",
-                "url": "mailto:contact@hoplalab.fr",
-                "altText": ""
+                "url": "/contact"
+            },
+            {
+                "type": "Link",
+                "label": "Mentions légales",
+                "url": "/mentions-legales"
             }
-
         ],
         "contacts": {
             "type": "ContactBlock",
             "title": "Contact",
             "phoneNumber": "0685265925",
-            "phoneAltText": "My phone number",
+            "phoneAltText": "Appeler le labo",
             "email": "contact@hoplalab.fr",
-            "emailAltText": "My email",
+            "emailAltText": "Écrire au labo",
             "address": "3 rue de la Coulmière, 89420 Marmeaux",
-            "addressAltText": "My address"
+            "addressAltText": "Voir l’adresse sur une carte"
         },
         "copyrightText": "Tous les contenus sont la propriété de Hopla Lab sauf autres mentions",
         "styles": {
             "self": {
                 "width": "narrow",
-                "padding": [
-                    "pt-16",
-                    "pb-16",
-                    "pr-4",
-                    "pl-4"
-                ]
+                "padding": ["pt-16", "pb-16", "pr-4", "pl-4"]
             }
         }
     }

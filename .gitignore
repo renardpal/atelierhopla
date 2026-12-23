@@ -3,9 +3,6 @@
 # dependencies
 /node_modules
 
-# stackbit
-.stackbit/cache
-.cache
 
 # testing
 /coverage
@@ -15,6 +12,7 @@
 
 # production
 /build
+/out/
 
 # misc
 .DS_Store
@@ -39,3 +37,6 @@ yarn-error.log*
 
 # Local Netlify folder
 .netlify
+
+# typescript
+*.tsbuildinfo

@@ -1,38 +1,20 @@
-import { ContentObject, PageModelType } from '@/types';
-import NextLink, { LinkProps as NextLinkProps } from 'next/link';
+import NextLink from 'next/link';
 import * as React from 'react';
 
-import { Annotated } from '@/components/Annotated';
+type LinkProps = React.AnchorHTMLAttributes<HTMLAnchorElement> & { href: string };
 
-type RegularLinkProps = React.PropsWithChildren & NextLinkProps & React.AnchorHTMLAttributes<HTMLAnchorElement>;
-
-type LinkProps = RegularLinkProps | (Omit<RegularLinkProps, 'href'> & { href: PageModelType });
-
-const Link: React.FC<LinkProps> = (props) => {
-    const { children, href: hrefArgument, ...other } = props;
-    let hrefString: string = null;
-    let hrefContent: ContentObject = null;
-
-    if (typeof hrefArgument === 'string') {
-        hrefString = hrefArgument;
-    } else {
-        hrefContent = hrefArgument;
-        hrefString = hrefArgument.__metadata.urlPath;
+export default function Link({ children, href, ...other }: LinkProps) {
+    // Lien interne : navigation Next.js. Pour tout le reste (mailto, tel, sites externes) : balise <a>.
+    if (/^\/(?!\/)/.test(href)) {
+        return (
+            <NextLink href={href} {...other}>
+                {children}
+            </NextLink>
+        );
     }
-
-    // Pass Any internal link to Next.js Link, for anything else, use <a> tag
-    const internal = /^\/(?!\/)/.test(hrefString);
-    const linkTag = internal ? (
-        <NextLink href={hrefString} {...other}>
-            {children}
-        </NextLink>
-    ) : (
-        <a href={hrefString} {...other}>
+    return (
+        <a href={href} {...other}>
             {children}
         </a>
     );
-
-    return hrefContent ? <Annotated content={hrefContent}>{linkTag}</Annotated> : linkTag;
-};
-
-export default Link;
+}

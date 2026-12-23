@@ -1,49 +1,35 @@
 import Head from 'next/head';
 
-import { DynamicComponent } from '@/components/components-registry';
-import { PageComponentProps } from '@/types';
-import { allContent } from '@/utils/content';
-import { seoGenerateMetaDescription, seoGenerateMetaTags, seoGenerateTitle } from '@/utils/seo-utils';
-import { resolveStaticProps } from '@/utils/static-props-resolvers';
+import PageLayout from '@/components/layouts/PageLayout';
+import { PageProps } from '@/types';
+import { assetUrl } from '@/utils/asset-url';
+import { allUrlPaths, pageProps } from '@/utils/content';
 
-const Page: React.FC<PageComponentProps> = (props) => {
-    const { global, ...page } = props;
+export default function Page(props: PageProps) {
+    const { global, metaTitle, title, metaDescription } = props;
     const { site } = global;
-    const title = seoGenerateTitle(page, site);
-    const metaTags = seoGenerateMetaTags(page, site);
-    const metaDescription = seoGenerateMetaDescription(page, site);
+    const pageTitle = metaTitle ?? `${title} - ${site.titleSuffix}`;
 
     return (
         <>
             <Head>
-                <title>{title}</title>
+                <title>{pageTitle}</title>
+                <meta property="og:title" content={pageTitle} />
+                <meta property="og:locale" content="fr_FR" />
                 {metaDescription && <meta name="description" content={metaDescription} />}
-                {metaTags.map((metaTag) => {
-                    if (metaTag.format === 'property') {
-                        // OpenGraph meta tags (og:*) should be have the format <meta property="og:…" content="…">
-                        return <meta key={metaTag.property} property={metaTag.property} content={metaTag.content} />;
-                    }
-                    return <meta key={metaTag.property} name={metaTag.property} content={metaTag.content} />;
-                })}
+                {metaDescription && <meta property="og:description" content={metaDescription} />}
                 <meta name="viewport" content="width=device-width, initial-scale=1" />
-                {site.favicon && <link rel="icon" href={site.favicon} />}
+                <link rel="icon" href={assetUrl(site.favicon)} />
             </Head>
-            <DynamicComponent {...props} />
+            <PageLayout {...props} />
         </>
     );
-};
+}
 
 export function getStaticPaths() {
-    const allData = allContent();
-    const paths = allData.map((obj) => obj.__metadata.urlPath).filter(Boolean);
-    return { paths, fallback: false };
+    return { paths: allUrlPaths(), fallback: false };
 }
 
 export function getStaticProps({ params }) {
-    const allData = allContent();
-    const urlPath = '/' + (params.slug || []).join('/');
-    const props = resolveStaticProps(urlPath, allData);
-    return { props };
+    return { props: pageProps('/' + (params.slug || []).join('/')) };
 }
-
-export default Page;

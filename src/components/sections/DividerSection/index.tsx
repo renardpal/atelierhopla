@@ -1,6 +1,5 @@
 import classNames from 'classnames';
 
-import { getDataAttrs } from '@/utils/get-data-attrs';
 import { mapStylesToClassNames as mapStyles } from '@/utils/map-styles-to-class-names';
 
 export default function DividerSection(props) {
@@ -8,7 +7,6 @@ export default function DividerSection(props) {
     return (
         <div
             id={elementId || null}
-            {...getDataAttrs(props)}
             className={classNames('w-full flex justify-center', styles.self?.padding ?? 'py-12 px-4')}
         >
             <div

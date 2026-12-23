@@ -1,171 +1,113 @@
 ---
 type: PageLayout
 title: Accueil
-colors: colors-a
+metaTitle: Hopla Lab - Laboratoire de tirage photo en Bourgogne
+metaDescription: >-
+  Hopla Lab, laboratoire de tirage photo en Bourgogne : tirage argentique, impression Fine Art et fac-similé.
 backgroundImage:
   type: BackgroundImage
   url: /images/bg1.jpg
-  backgroundSize: cover
-  backgroundPosition: center
-  backgroundRepeat: no-repeat
-  opacity: 100
-
 sections:
-  # ================================
-  #          HERO SECTION
-  # ================================
-  - elementId: ''
-    colors: colors-f
-    backgroundSize: full
-    type: HeroSection
-
-    # --- LOGO AU-DESSUS DU TITRE ---
+  - type: HeroSection
     media:
       type: ImageBlock
       url: /images/logo_hopla.svg
       altText: Logo Hopla Lab
       className: 'w-48 mx-auto'
-
     title: Hopla Lab
-
     subtitle: >-
       Tirage de vos photographies et expositions en Bourgogne.
-
     styles:
       self:
-        height: auto
-        width: wide
-        margin:
-          - mt-0
-          - mb-0
-          - ml-0
-          - mr-0
-        padding:
-          - pt-24
-          - pb-12
-          - pl-4
-          - pr-4
-
-        # --- SUPER IMPORTANT ---
-        # Permet de placer le logo au-dessus du titre
+        padding: ['pt-24', 'pb-12', 'pl-4', 'pr-4']
         flexDirection: col
         textAlign: center
 
-    actions: []
+  - type: FeaturedItemsSection
+    subtitle: Tirages
+    columns: 3
+    spacingX: 48
+    spacingY: 64
+    items:
+      - type: FeaturedItem
+        title: Argentique
+        text: |
+          - Développement noir et blanc
+          - Tirages traditionnels sur agrandisseur
+          - Ajustements sur mesure : contraste, densités, masquages
+          - Conseil sur le papier, le format et le rendu
+        actions:
+          - type: Button
+            style: secondary
+            icon: arrowUpRight
+            showIcon: true
+            altText: 'Voir la page Argentique'
+            url: /tirages/argentique
+      - type: FeaturedItem
+        title: Fine Art
+        text: |
+          - Impression pigmentaire haute qualité
+          - Papiers beaux-arts : mat, baryté, texturé
+          - Gestion précise des couleurs
+          - Contrôle qualité et finitions
+        actions:
+          - type: Button
+            style: secondary
+            icon: arrowUpRight
+            showIcon: true
+            altText: 'Voir la page Fine Art'
+            url: /tirages/fine-art
+      - type: FeaturedItem
+        title: Fac-similé
+        text: |
+          - Reproduction fidèle d’œuvres, de dessins, d’archives et de livres anciens
+          - Couleurs neutres, haute définition, respect des textures
+          - Pour les musées, les galeries et les éditeurs
+        actions:
+          - type: Button
+            style: secondary
+            icon: arrowUpRight
+            showIcon: true
+            altText: 'Voir la page Fac-similé'
+            url: /tirages/fac-simile
 
-  # ================================
-  #       FEATURED PROJECTS
-  # ================================
-  - colors: colors-f
-    type: FeaturedProjectsSection
-    elementId: ''
-    showDate: false
-    showDescription: true
-    showFeaturedImage: true
-    showReadMoreLink: true
+  - type: MediaGallerySection
+    title: Réalisations
+    columns: 3
+    aspectRatio: '3:2'
+    showCaption: true
+    images:
+      - type: ImageBlock
+        url: /images/provisoire/paysage.svg
+        altText: Photo à venir
+        caption: 'Photo à venir'
+      - type: ImageBlock
+        url: /images/provisoire/paysage.svg
+        altText: Photo à venir
+        caption: 'Photo à venir'
+      - type: ImageBlock
+        url: /images/provisoire/paysage.svg
+        altText: Photo à venir
+        caption: 'Photo à venir'
+
+  - type: TextSection
     variant: variant-b
-    projects:
-      - content/pages/projects/argentique.md
-      - content/pages/projects/fineart.md
-      - content/pages/projects/facsimile.md
-    styles:
-      self:
-        height: auto
-        width: wide
-        padding:
-          - pt-24
-          - pb-24
-          - pl-4
-          - pr-4
-        textAlign: left
-    subtitle: Services
+    title: Le labo
+    text: |
+      Tristan Happel est le tireur d’Hopla Lab. Il travaille à Marmeaux, dans l’Yonne.
 
-  # ================================
-  #         FEATURED POSTS
-  # ================================
-  - type: FeaturedPostsSection
-    elementId: ''
-    colors: colors-f
-    variant: variant-d
-    subtitle: Featured Posts
-    showFeaturedImage: false
+      *[Texte provisoire : deux ou trois phrases sur sa façon de travailler.]*
+
+      [Découvrir le labo](/le-labo/)
+
+  - type: CtaSection
+    title: Un tirage, une exposition ?
+    text: Décrivez votre projet, nous revenons vers vous avec un devis.
     actions:
-      - type: Link
-        label: See all posts
-        url: /blog
-    posts:
-      - content/pages/blog/post-six.md
-      - content/pages/blog/post-four.md
-      - content/pages/blog/post-three.md
-    showDate: true
-    showExcerpt: true
-    showReadMoreLink: true
+      - type: Button
+        label: Nous écrire
+        url: /contact
     styles:
       self:
-        height: auto
-        width: narrow
-        padding:
-          - pt-28
-          - pb-48
-          - pl-4
-          - pr-4
-        textAlign: left
-
-  # ================================
-  #         CONTACT SECTION
-  # ================================
-  - type: ContactSection
-    colors: colors-f
-    backgroundSize: full
-    title: 'Got an interesting project? Tell me more...💬'
-    form:
-      type: FormBlock
-      elementId: sign-up-form
-      fields:
-        - name: firstName
-          label: Votre prénom
-          hideLabel: true
-          placeholder: Prénom
-          isRequired: true
-          width: 1/2
-          type: TextFormControl
-        - name: lastName
-          label: Nom
-          hideLabel: true
-          placeholder: Nom
-          isRequired: false
-          width: 1/2
-          type: TextFormControl
-        - name: email
-          label: Email
-          hideLabel: true
-          placeholder: Email
-          isRequired: true
-          width: 1/2
-          type: EmailFormControl
-        - name: updatesConsent
-          label: Sign me up to recieve updates
-          isRequired: false
-          width: full
-          type: CheckboxFormControl
-      submitLabel: 'Submit 🚀'
-      styles:
-        self:
-          textAlign: center
-    styles:
-      self:
-        height: auto
-        width: narrow
-        margin:
-          - mt-0
-          - mb-0
-          - ml-0
-          - mr-0
-        padding:
-          - pt-12
-          - pb-12
-          - pr-4
-          - pl-4
-        flexDirection: row
-        textAlign: left
+        padding: ['pt-16', 'pb-24', 'pl-4', 'pr-4']
 ---

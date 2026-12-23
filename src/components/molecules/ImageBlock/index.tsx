@@ -1,4 +1,4 @@
-import { Annotated } from '@/components/Annotated';
+import { assetUrl } from '@/utils/asset-url';
 
 export default function ImageBlock(props) {
     const { elementId, className, url, altText = '' } = props;
@@ -6,9 +6,5 @@ export default function ImageBlock(props) {
         return null;
     }
 
-    return (
-        <Annotated content={props}>
-            <img id={elementId || null} className={className} src={url} alt={altText} />
-        </Annotated>
-    );
+    return <img id={elementId || null} className={className} src={assetUrl(url)} alt={altText} />;
 }
