@@ -1,14 +1,17 @@
 ---
 type: PageLayout
 title: Fac-similé
+metaTitle: Fac-similé et reproduction d’œuvres en Bourgogne - Hopla Lab
+service: Fac-similé et reproduction d’œuvres et d’archives
 metaDescription: >-
-  Reproduction fidèle d’œuvres, de dessins, d’archives et de livres anciens pour musées, galeries et éditeurs.
+  Fac-similé et reproduction fidèle d’œuvres, de dessins, d’archives et de livres anciens pour les musées,
+  archives, galeries et éditeurs, en Bourgogne et à Paris.
 backgroundImage:
   type: BackgroundImage
   url: /images/bg1.jpg
 sections:
   - type: HeroSection
-    title: Fac-similé
+    title: Fac-similé et reproduction d’œuvres
     subtitle: >-
       Reproduire une œuvre ou une archive au plus près de l’original.
     styles:
@@ -42,7 +45,7 @@ sections:
     variant: variant-b
     title: Pour qui ?
     text: |
-      Musées, galeries, éditeurs, archives et collectionneurs.
+      Musées, galeries, éditeurs, archives et collectionneurs, en Bourgogne, à Paris et ailleurs.
 
       Des reproductions ont été réalisées pour l’essentiel aux Archives diplomatiques du ministère des Affaires étrangères. Un livre reprend de nombreuses prises de vue en studio et numérisations de Tristan Happel : *Archives diplomatiques françaises. Conservation, mémoire, découvertes*, Éditions de La Martinière, octobre 2019.
 

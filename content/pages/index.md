@@ -1,9 +1,10 @@
 ---
 type: PageLayout
 title: Accueil
-metaTitle: Hopla Lab - Laboratoire de tirage photo en Bourgogne
+metaTitle: Labo photo à Avallon, en Bourgogne - Hopla Lab
 metaDescription: >-
-  Hopla Lab, laboratoire de tirage photo en Bourgogne : tirage argentique, impression Fine Art et fac-similé.
+  Laboratoire de tirage photo à Avallon, dans l’Yonne : tirage argentique noir et blanc, impression Fine Art,
+  fac-similé et tirages d’exposition, à 2 h 30 de Paris.
 backgroundImage:
   type: BackgroundImage
   url: /images/bg1.jpg
@@ -16,7 +17,7 @@ sections:
       className: 'w-48 mx-auto'
     title: Hopla Lab
     subtitle: >-
-      Tirage de vos photographies et expositions en Bourgogne.
+      Laboratoire de tirage photo à Avallon, en Bourgogne.
     styles:
       self:
         padding: ['pt-24', 'pb-12', 'pl-4', 'pr-4']
@@ -98,6 +99,16 @@ sections:
       Diplômé de l’École nationale supérieure Louis-Lumière, il mêle au laboratoire l’argentique, le numérique et les procédés anciens.
 
       [Découvrir le labo](/le-labo/)
+
+  - type: TextSection
+    variant: variant-b
+    title: À Avallon, en Bourgogne
+    text: |
+      Hopla Lab s’installe à Avallon, dans l’Yonne, entre Auxerre et Dijon, à la porte du Morvan et à quelques kilomètres de Vézelay. Le labo s’adresse aux photographes, aux artistes, aux galeries et aux musées de Bourgogne, de Paris et d’ailleurs.
+
+      Avallon est à environ 2 h 30 de Paris en voiture. On y vient aussi en TER depuis la gare de Paris-Bercy.
+
+      [Préparer votre venue](/avallon/) · [Tirages d’exposition](/tirages/exposition/)
 
   - type: CtaSection
     title: Un tirage, une exposition ?

@@ -10,6 +10,7 @@ export default function NotFound(props: PageProps) {
         <>
             <Head>
                 <title>Page introuvable - Hopla Lab</title>
+                <meta name="robots" content="noindex" />
                 <link rel="icon" href={assetUrl(props.global.site.favicon)} />
             </Head>
             <PageLayout {...props} />

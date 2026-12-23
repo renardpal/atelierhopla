@@ -18,6 +18,19 @@ npm run dev
 
 Les textes entre crochets, les prix à `00 €` et les délais à `00 jours` sont provisoires.
 
+## Référencement
+
+Chaque page a en tête un titre (`metaTitle`) et un texte (`metaDescription`) pour Google.
+`noindex: true` garde une page hors de Google et du plan du site. C'est le cas de `tarifs.md` et de
+`mentions-legales.md` tant qu'elles sont provisoires : retirer la ligne une fois les vrais contenus en place.
+
+Le plan du site (`sitemap.xml`) se génère tout seul et suit l'adresse du site, domaine personnalisé compris.
+
+Quand le local d'Avallon a une adresse, la mettre à jour dans :
+
+- `content/data/config.json` : `business.address` (lue par Google) et `footer.contacts.address`
+- `content/pages/` : `index.md`, `avallon.md`, `le-labo.md`, `tarifs.md`, `tirages/exposition.md` et `mentions-legales.md`
+
 ## Formulaire de contact
 
 Le site n'a pas de serveur : le formulaire prépare un email dans la messagerie du visiteur.
@@ -31,9 +44,10 @@ Après l'ajout d'un domaine personnalisé, relancer ce workflow depuis l'onglet 
 
 Pour un autre hébergeur :
 
-`npm run build` génère un site statique dans `out/`, à déposer chez n'importe quel hébergeur.
+`SITE_URL=https://mon-domaine.fr npm run build` génère un site statique dans `out/`, à déposer chez n'importe quel
+hébergeur. `SITE_URL` est l'adresse publique, donnée à Google.
 Pour une adresse avec sous-dossier, comme `renardpal.github.io/atelierhopla` :
 
 ```sh
-BASE_PATH=/atelierhopla npm run build
+BASE_PATH=/atelierhopla SITE_URL=https://renardpal.github.io/atelierhopla npm run build
 ```

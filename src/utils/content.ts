@@ -39,5 +39,18 @@ export function globalProps(): PageProps['global'] {
 
 export function pageProps(urlPath: string): PageProps {
     const { attributes } = frontmatter<ContentObject>(fs.readFileSync(pageFiles()[urlPath], 'utf8'));
-    return { ...attributes, global: globalProps() };
+    const parentPath = path.posix.dirname(urlPath);
+    const parent = parentPath !== '/' && urlPath !== '/' ? pageFiles()[parentPath] : null;
+    return {
+        ...attributes,
+        urlPath,
+        // Page au-dessus dans l'arborescence, pour le fil d'Ariane transmis à Google.
+        parent: parent
+            ? {
+                  urlPath: parentPath,
+                  title: frontmatter<ContentObject>(fs.readFileSync(parent, 'utf8')).attributes.title
+              }
+            : null,
+        global: globalProps()
+    };
 }

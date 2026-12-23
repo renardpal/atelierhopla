@@ -1,16 +1,19 @@
 ---
 type: PageLayout
 title: Argentique
+metaTitle: Tirage argentique noir et blanc à Avallon - Hopla Lab
+service: Développement et tirage argentique noir et blanc
 metaDescription: >-
-  Développement noir et blanc et tirage argentique traditionnel sur agrandisseur, en Bourgogne.
+  Développement de films noir et blanc et tirage argentique à l’agrandisseur par Tristan Happel, tireur en
+  Bourgogne. Contraste, densités et masquages sur mesure.
 backgroundImage:
   type: BackgroundImage
   url: /images/bg1.jpg
 sections:
   - type: HeroSection
-    title: Argentique
+    title: Tirage argentique
     subtitle: >-
-      Développement et tirage noir et blanc, à l’agrandisseur.
+      Développement et tirage noir et blanc à l’agrandisseur, en Bourgogne.
     styles:
       self:
         padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
@@ -56,6 +59,14 @@ sections:
     title: Films acceptés
     text: |
       *[À compléter : formats de film et procédés pris en charge.]*
+
+  - type: TextSection
+    variant: variant-b
+    title: Suivre votre tirage
+    text: |
+      Vous pouvez [venir à Avallon](/avallon/) sur rendez-vous ou travailler à distance.
+
+      Pour une série destinée à être accrochée, voir la page [Tirages d’exposition](/tirages/exposition/).
 
   - type: CtaSection
     title: Tarifs et commande

@@ -1,8 +1,10 @@
 ---
 type: PageLayout
 title: Réalisations
+metaTitle: Tirages d’exposition et reproductions - Hopla Lab, Bourgogne
 metaDescription: >-
-  Tirages d’exposition, reproductions patrimoniales et photographies de Tristan Happel, Hopla Lab.
+  Tirages d’exposition pour Paolo Roversi et Nyima Marin, reproductions pour les Archives diplomatiques et
+  photographies de Tristan Happel, tireur en Bourgogne.
 backgroundImage:
   type: BackgroundImage
   url: /images/bg1.jpg

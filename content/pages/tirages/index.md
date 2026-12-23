@@ -1,8 +1,10 @@
 ---
 type: PageLayout
 title: Tirages
+metaTitle: Tirage photo professionnel en Bourgogne - Hopla Lab
 metaDescription: >-
-  Tirage argentique, impression Fine Art et fac-similé au laboratoire Hopla Lab, en Bourgogne.
+  Tirage argentique à l’agrandisseur, impression pigmentaire Fine Art ou fac-similé : choisir le bon tirage
+  avec Hopla Lab, laboratoire photo à Avallon, en Bourgogne.
 backgroundImage:
   type: BackgroundImage
   url: /images/bg1.jpg
@@ -73,6 +75,8 @@ sections:
       **Vous avez des fichiers numériques.** L’impression Fine Art convient aux expositions, aux portfolios et aux éditions limitées.
 
       **Vous avez un original à reproduire.** Le fac-similé restitue un dessin, une archive ou un livre au plus près de l’objet.
+
+      **Vous préparez une exposition.** Voir la page [Tirages d’exposition](/tirages/exposition/).
 
   - type: CtaSection
     title: Vous hésitez ?

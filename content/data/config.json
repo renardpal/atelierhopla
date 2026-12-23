@@ -2,6 +2,26 @@
     "type": "Config",
     "favicon": "/images/favicon.svg",
     "titleSuffix": "Hopla Lab",
+    "shareImage": "/images/photos/heningsvoer.jpg",
+    "business": {
+        "name": "Hopla Lab",
+        "description": "Laboratoire de tirage photo en Bourgogne : tirage argentique noir et blanc, impression Fine Art, fac-similé et tirages d’exposition.",
+        "telephone": "+33685265925",
+        "email": "contact@hoplalab.fr",
+        "address": {
+            "streetAddress": "3 rue de la Coulmière",
+            "postalCode": "89420",
+            "addressLocality": "Marmeaux",
+            "addressRegion": "Bourgogne-Franche-Comté",
+            "addressCountry": "FR"
+        },
+        "areaServed": ["Avallon", "Vézelay", "Auxerre", "Dijon", "Yonne", "Côte-d’Or", "Nièvre", "Bourgogne", "Paris"],
+        "founder": {
+            "name": "Tristan Happel",
+            "jobTitle": "Tireur et photographe",
+            "sameAs": ["https://www.linkedin.com/in/tristan-happel/", "https://tristanhappel.fr/"]
+        }
+    },
     "header": {
         "type": "Header",
         "headerVariant": "variant-c",
@@ -72,6 +92,16 @@
                 "type": "Link",
                 "label": "Fac-similé",
                 "url": "/tirages/fac-simile"
+            },
+            {
+                "type": "Link",
+                "label": "Exposition",
+                "url": "/tirages/exposition"
+            },
+            {
+                "type": "Link",
+                "label": "Venir à Avallon",
+                "url": "/avallon"
             },
             {
                 "type": "Link",

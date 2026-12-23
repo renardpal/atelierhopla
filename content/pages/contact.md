@@ -1,8 +1,10 @@
 ---
 type: PageLayout
 title: Contact
+metaTitle: Contacter le labo photo, Avallon et Bourgogne - Hopla Lab
 metaDescription: >-
-  Contacter Hopla Lab pour un tirage argentique, une impression Fine Art ou un fac-similé.
+  Parlez de votre projet à Hopla Lab, laboratoire de tirage photo en Bourgogne : tirage argentique, impression
+  Fine Art, fac-similé ou exposition. Rendez-vous au 06 85 26 59 25.
 backgroundImage:
   type: BackgroundImage
   url: /images/bg1.jpg
