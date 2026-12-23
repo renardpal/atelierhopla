@@ -78,25 +78,24 @@ sections:
     showCaption: true
     images:
       - type: ImageBlock
-        url: /images/provisoire/paysage.svg
-        altText: Photo à venir
-        caption: 'Photo à venir'
+        url: /images/photos/paolo-roversi-exposition.jpg
+        altText: 'Exposition des tirages de Paolo Roversi, Pace/McGill Gallery, New York'
+        caption: 'Exposition des tirages de Paolo Roversi, Pace/McGill Gallery, New York'
       - type: ImageBlock
-        url: /images/provisoire/paysage.svg
-        altText: Photo à venir
-        caption: 'Photo à venir'
+        url: /images/photos/nyima-marin-controle.jpg
+        altText: 'Contrôle des tirages par l’artiste Nyima Marin'
+        caption: 'Contrôle des tirages par l’artiste Nyima Marin'
       - type: ImageBlock
-        url: /images/provisoire/paysage.svg
-        altText: Photo à venir
-        caption: 'Photo à venir'
-
+        url: /images/photos/embleme-napoleon.jpg
+        altText: 'Détail de l’emblème de Napoléon cousu de fil d’or sur un traité français'
+        caption: 'Détail de l’emblème de Napoléon cousu de fil d’or sur un traité français'
   - type: TextSection
     variant: variant-b
     title: Le labo
     text: |
-      Tristan Happel est le tireur d’Hopla Lab. Il travaille à Marmeaux, dans l’Yonne.
+      Tristan Happel accompagne les artistes et les auteurs photographes. Il les oriente et les conseille sur les techniques et les supports adaptés à leurs projets.
 
-      *[Texte provisoire : deux ou trois phrases sur sa façon de travailler.]*
+      Diplômé de l’École nationale supérieure Louis-Lumière, il mêle au laboratoire l’argentique, le numérique et les procédés anciens.
 
       [Découvrir le labo](/le-labo/)
 

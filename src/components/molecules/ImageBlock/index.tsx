@@ -6,5 +6,5 @@ export default function ImageBlock(props) {
         return null;
     }
 
-    return <img id={elementId || null} className={className} src={assetUrl(url)} alt={altText} />;
+    return <img id={elementId || null} className={className} src={assetUrl(url)} alt={altText} loading="lazy" />;
 }

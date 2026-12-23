@@ -21,14 +21,13 @@ sections:
     showCaption: true
     images:
       - type: ImageBlock
-        url: /images/provisoire/paysage.svg
-        altText: Photo à venir
-        caption: 'Photo à venir : original et fac-similé'
+        url: /images/photos/prise-de-vue-plan.jpg
+        altText: 'Prise de vue d’un plan grand format'
+        caption: 'Prise de vue d’un plan grand format'
       - type: ImageBlock
-        url: /images/provisoire/paysage.svg
-        altText: Photo à venir
-        caption: 'Photo à venir : prise de vue'
-
+        url: /images/photos/phototype-albumine.jpg
+        altText: 'Préparation à la numérisation d’un phototype sur papier albuminé colorisé'
+        caption: 'Préparation à la numérisation d’un phototype sur papier albuminé colorisé'
   - type: TextSection
     variant: variant-b
     title: Le travail
@@ -37,7 +36,7 @@ sections:
       - Couleurs neutres, haute définition, respect des textures
       - Pour les musées, les galeries et les éditeurs
 
-      *[Texte provisoire : prise de vue ou numérisation, réglage des couleurs, choix du support.]*
+      Objets, volumes reliés, phototypes : la méthode de prise de vue s’adapte à chaque original et à son utilisation, avec la plus grande attention portée à ces objets délicats.
 
   - type: TextSection
     variant: variant-b
@@ -45,7 +44,7 @@ sections:
     text: |
       Musées, galeries, éditeurs, archives et collectionneurs.
 
-      *[À compléter : exemples de projets.]*
+      Des reproductions ont été réalisées pour l’essentiel aux Archives diplomatiques du ministère des Affaires étrangères. Un livre reprend de nombreuses prises de vue en studio et numérisations de Tristan Happel : *Archives diplomatiques françaises. Conservation, mémoire, découvertes*, Éditions de La Martinière, octobre 2019.
 
   - type: TextSection
     variant: variant-b

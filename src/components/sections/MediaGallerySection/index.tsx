@@ -10,6 +10,7 @@ type MediaGalleryItemProps = {
     showCaption: boolean;
     enableHover: boolean;
     aspectRatio: string;
+    className?: string;
 };
 
 export default function MediaGallerySection(props) {
@@ -26,6 +27,8 @@ export default function MediaGallerySection(props) {
         enableHover,
         styles = {}
     } = props;
+    // Sans format imposé, les photos gardent leurs proportions et se rangent en colonnes.
+    const isMasonry = aspectRatio === 'auto';
     const sectionAlign = styles.self?.textAlign ?? 'left';
     return (
         <Section elementId={elementId} colors={colors} styles={styles.self}>
@@ -43,12 +46,10 @@ export default function MediaGallerySection(props) {
             )}
             {images.length > 0 && (
                 <div
-                    className={classNames('grid place-items-center', mapColStyles(columns), {
+                    className={classNames(isMasonry ? mapMasonryStyles(columns) : ['grid', mapColStyles(columns)], {
                         'mt-12': title || subtitle
                     })}
-                    style={{
-                        gap: spacing ? `${spacing}px` : undefined
-                    }}
+                    style={{ gap: `${spacing}px` }}
                 >
                     {images.map((image, index) => (
                         <MediaGalleryImage
@@ -57,6 +58,7 @@ export default function MediaGallerySection(props) {
                             showCaption={showCaption}
                             enableHover={enableHover}
                             aspectRatio={aspectRatio}
+                            className={isMasonry ? 'break-inside-avoid pb-6' : null}
                         />
                     ))}
                 </div>
@@ -66,23 +68,21 @@ export default function MediaGallerySection(props) {
 }
 
 function MediaGalleryImage(props: MediaGalleryItemProps) {
-    const { image, showCaption, enableHover, aspectRatio } = props;
+    const { image, showCaption, enableHover, aspectRatio, className } = props;
     if (!image) {
         return null;
     }
     return (
-        <figure className={classNames('overflow-hidden', 'relative', 'w-full', mapAspectRatioStyles(aspectRatio))}>
-            <ImageBlock
-                {...image}
-                className={classNames('w-full h-full object-cover', {
-                    'transition-transform hover:scale-105': enableHover
-                })}
-            />
-            {showCaption && image.caption && (
-                <figcaption className="absolute bg-inverse/70 text-inverse left-0 mx-2 bottom-2 p-1.5 text-xs pointer-events-none">
-                    {image.caption}
-                </figcaption>
-            )}
+        <figure className={classNames('w-full', className)}>
+            <div className={classNames('overflow-hidden', mapAspectRatioStyles(aspectRatio))}>
+                <ImageBlock
+                    {...image}
+                    className={classNames('w-full h-full object-cover', {
+                        'transition-transform hover:scale-105': enableHover
+                    })}
+                />
+            </div>
+            {showCaption && image.caption && <figcaption className="mt-2 text-sm">{image.caption}</figcaption>}
         </figure>
     );
 }
@@ -122,5 +122,16 @@ function mapColStyles(columns) {
             return 'grid-cols-2 sm:grid-cols-4 md:grid-cols-7';
         default:
             return null;
+    }
+}
+
+function mapMasonryStyles(columns) {
+    switch (columns) {
+        case 2:
+            return 'sm:columns-2';
+        case 3:
+            return 'columns-2 sm:columns-3';
+        default:
+            return 'columns-2 sm:columns-4';
     }
 }

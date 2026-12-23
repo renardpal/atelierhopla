@@ -21,14 +21,13 @@ sections:
     showCaption: true
     images:
       - type: ImageBlock
-        url: /images/provisoire/paysage.svg
-        altText: Photo à venir
-        caption: 'Photo à venir : impression en cours'
+        url: /images/photos/nyima-marin-controle.jpg
+        altText: 'Contrôle des tirages par l’artiste Nyima Marin'
+        caption: 'Contrôle des tirages par l’artiste Nyima Marin'
       - type: ImageBlock
-        url: /images/provisoire/paysage.svg
-        altText: Photo à venir
-        caption: 'Photo à venir : texture du papier'
-
+        url: /images/photos/charte-calibration.jpg
+        altText: 'Charte de calibration pour imprimante Latex'
+        caption: 'Charte de calibration pour imprimante Latex'
   - type: TextSection
     variant: variant-b
     title: Le travail
