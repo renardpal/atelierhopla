@@ -1,8 +1,10 @@
 ---
 type: PageLayout
 title: Le labo
+metaTitle: Tristan Happel, tireur photo en Bourgogne - Hopla Lab
 metaDescription: >-
-  Hopla Lab, le laboratoire de tirage photo de Tristan Happel à Marmeaux, en Bourgogne.
+  Tristan Happel, tireur diplômé de l’École Louis-Lumière, accompagne artistes, photographes et musées. Son
+  laboratoire de tirage s’installe à Avallon, dans l’Yonne.
 backgroundImage:
   type: BackgroundImage
   url: /images/bg1.jpg
@@ -10,7 +12,7 @@ sections:
   - type: HeroSection
     title: Le labo
     subtitle: >-
-      Un laboratoire de tirage photo à Marmeaux, en Bourgogne.
+      Un laboratoire de tirage photo qui s’installe à Avallon, en Bourgogne.
     styles:
       self:
         padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
@@ -56,9 +58,13 @@ sections:
     variant: variant-b
     title: Venir au labo
     text: |
-      3 rue de la Coulmière, 89420 Marmeaux
+      Le labo s’installe à Avallon. La nouvelle adresse et la date d’ouverture seront annoncées sur ce site.
+
+      D’ici là, l’adresse reste le 3 rue de la Coulmière, 89420 Marmeaux.
 
       Sur rendez-vous : [06 85 26 59 25](tel:0685265925)
+
+      [Venir à Avallon en train ou en voiture](/avallon/)
 
       *[À confirmer : jours et horaires.]*
 ---

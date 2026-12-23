@@ -3,7 +3,7 @@
     "version": "0.2.0",
     "scripts": {
         "dev": "next dev",
-        "build": "next build && cp out/404/index.html out/404.html",
+        "build": "next build && cp out/404/index.html out/404.html && node scripts/sitemap.mjs",
         "start": "next start"
     },
     "dependencies": {

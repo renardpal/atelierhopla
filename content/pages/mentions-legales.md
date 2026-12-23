@@ -1,6 +1,7 @@
 ---
 type: PageLayout
 title: Mentions légales
+noindex: true
 metaDescription: >-
   Mentions légales du site Hopla Lab.
 backgroundImage:

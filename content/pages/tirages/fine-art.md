@@ -1,16 +1,19 @@
 ---
 type: PageLayout
 title: Fine Art
+metaTitle: Tirage Fine Art à Avallon, en Bourgogne - Hopla Lab
+service: Impression pigmentaire Fine Art
 metaDescription: >-
-  Impression pigmentaire Fine Art sur papiers beaux-arts, en Bourgogne.
+  Impression pigmentaire sur papiers beaux-arts mats, barytés ou texturés, avec une gestion précise des
+  couleurs. Laboratoire de tirage Fine Art en Bourgogne.
 backgroundImage:
   type: BackgroundImage
   url: /images/bg1.jpg
 sections:
   - type: HeroSection
-    title: Fine Art
+    title: Tirage Fine Art
     subtitle: >-
-      Impression pigmentaire sur papiers beaux-arts.
+      Impression pigmentaire sur papiers beaux-arts, en Bourgogne.
     styles:
       self:
         padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
@@ -52,6 +55,14 @@ sections:
     title: Vos fichiers
     text: |
       *[À compléter : format, résolution et profil de couleur attendus.]*
+
+  - type: TextSection
+    variant: variant-b
+    title: Pour quels projets ?
+    text: |
+      Portfolios, éditions limitées, œuvres d’artistes et [tirages d’exposition](/tirages/exposition/).
+
+      Les fichiers s’envoient par lien de téléchargement. Pour choisir un papier, vous pouvez aussi [venir à Avallon](/avallon/) sur rendez-vous.
 
   - type: CtaSection
     title: Tarifs et commande

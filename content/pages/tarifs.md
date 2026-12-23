@@ -1,6 +1,8 @@
 ---
 type: PageLayout
 title: Tarifs et commande
+# Retirer cette ligne quand les vrais prix et délais sont en place.
+noindex: true
 metaDescription: >-
   Formats, tarifs, délais et envoi de vos fichiers ou films chez Hopla Lab.
 backgroundImage:
