@@ -25,6 +25,12 @@ L'adresse et l'objet se règlent dans `content/pages/contact.md`.
 
 ## Mettre en ligne
 
+Chaque changement sur `main` met le site en ligne sur GitHub Pages (`.github/workflows/pages.yml`).
+Dans les réglages du dépôt, la source de Pages doit être « GitHub Actions ».
+Après l'ajout d'un domaine personnalisé, relancer ce workflow depuis l'onglet Actions.
+
+Pour un autre hébergeur :
+
 `npm run build` génère un site statique dans `out/`, à déposer chez n'importe quel hébergeur.
 Pour une adresse avec sous-dossier, comme `renardpal.github.io/atelierhopla` :
 
