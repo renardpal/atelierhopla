@@ -4,12 +4,12 @@ title: Réalisations
 metaTitle: Tirages d’exposition et reproductions - Hopla Lab, Bourgogne
 metaDescription: >-
   Tirages d’exposition pour Paolo Roversi et Nyima Marin, reproductions pour les Archives diplomatiques et
-  photographies de Tristan Happel, tireur en Bourgogne.
+  photographies : le travail de Tristan Happel, tireur en Bourgogne.
 sections:
   - type: HeroSection
     title: Réalisations
     subtitle: >-
-      Tirages, reproductions et photographies de Tristan Happel.
+      Mes tirages, mes reproductions et mes photographies.
     styles:
       self:
         padding: ['pt-16', 'pb-16', 'pl-4', 'pr-4']
@@ -167,7 +167,7 @@ sections:
     text: Exposition, portfolio ou tirage unique.
     actions:
       - type: Button
-        label: Nous écrire
+        label: M’écrire
         url: /contact
     styles:
       self:

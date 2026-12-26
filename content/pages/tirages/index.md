@@ -27,7 +27,7 @@ sections:
       - Ajustements sur mesure : contraste, densités, masquages
       - Conseil sur le papier, le format et le rendu
 
-      Tristan Happel étudie les possibilités de rendu des procédés monochromes, en particulier le développement lent (*stand development*).
+      J’étudie les possibilités de rendu des procédés monochromes, en particulier le développement lent (*stand development*).
 
       [Tout sur le tirage argentique](/tirages/argentique/)
     styles:
@@ -102,7 +102,7 @@ sections:
       - Couleurs neutres, haute définition, respect des textures
       - Pour les musées, les galeries et les éditeurs
 
-      Objets, volumes reliés, phototypes : la prise de vue s’adapte à chaque original et à son utilisation.
+      Objets, volumes reliés, phototypes : j’adapte la prise de vue à chaque original et à son utilisation.
 
       [Tout sur le fac-similé](/tirages/fac-simile/)
     styles:
@@ -130,7 +130,7 @@ sections:
   - type: CtaSection
     colors: colors-c
     title: Vous hésitez ?
-    text: Dites-nous ce que vous avez et ce que vous imaginez.
+    text: Dites-moi ce que vous avez et ce que vous imaginez.
     actions:
       - type: Button
         label: Demander conseil
