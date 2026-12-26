@@ -13,7 +13,7 @@ export default function CtaSection(props) {
         <Section elementId={elementId} colors={colors} backgroundSize={backgroundSize} styles={styles.self}>
             <div
                 className={classNames(
-                    'flex flex-col gap-8',
+                    'flex flex-col gap-8 pt-6 border-t-2 border-current',
                     styles.self?.flexDirection !== 'col' && 'lg:flex-row lg:items-center lg:justify-between'
                 )}
             >
