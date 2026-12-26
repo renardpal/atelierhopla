@@ -2,6 +2,7 @@ import classNames from 'classnames';
 
 import Link from '@/components/atoms/Link';
 import { iconMap } from '@/components/svgs';
+import { useAriaCurrent } from '@/utils/use-aria-current';
 
 export default function HeaderLink(props) {
     const { elementId, className, label, altText, url, showIcon, icon, iconPosition = 'right' } = props;
@@ -11,6 +12,7 @@ export default function HeaderLink(props) {
         <Link
             href={url}
             aria-label={altText}
+            aria-current={useAriaCurrent(url)}
             id={elementId || null}
             className={classNames(
                 'relative inline-flex items-center justify-center gap-1.5 text-center leading-tight none tracking-widest no-underline',

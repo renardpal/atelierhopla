@@ -64,20 +64,6 @@ sections:
             altText: 'Voir la page Fac-similé'
             url: /tirages/fac-simile
 
-  - type: TextSection
-    variant: variant-b
-    title: Lequel choisir ?
-    text: |
-      Tristan Happel accompagne les artistes et les auteurs photographes. Il les oriente et les conseille sur les techniques et les supports adaptés à leurs projets.
-
-      **Vous avez des négatifs.** Le tirage argentique part de votre film et se fait à l’agrandisseur.
-
-      **Vous avez des fichiers numériques.** L’impression Fine Art convient aux expositions, aux portfolios et aux éditions limitées.
-
-      **Vous avez un original à reproduire.** Le fac-similé restitue un dessin, une archive ou un livre au plus près de l’objet.
-
-      **Vous préparez une exposition.** Voir la page [Tirages d’exposition](/tirages/exposition/).
-
   - type: CtaSection
     title: Vous hésitez ?
     text: Dites-nous ce que vous avez et ce que vous imaginez.

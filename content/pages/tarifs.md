@@ -21,32 +21,32 @@ sections:
     variant: variant-b
     title: Argentique
     text: |
-      | Format | Prix |
-      | --- | --- |
-      | Développement d’un film | 00 € |
-      | Planche-contact | 00 € |
-      | 18 × 24 cm | 00 € |
-      | 24 × 30 cm | 00 € |
-      | 30 × 40 cm | 00 € |
-      | 40 × 50 cm | 00 € |
+      | Format | Prix | Délai |
+      | --- | --- | --- |
+      | Développement d’un film | 00 € | 00 jours |
+      | Planche-contact | 00 € | 00 jours |
+      | 18 × 24 cm | 00 € | 00 jours |
+      | 24 × 30 cm | 00 € | 00 jours |
+      | 30 × 40 cm | 00 € | 00 jours |
+      | 40 × 50 cm | 00 € | 00 jours |
 
   - type: TextSection
     variant: variant-b
     title: Fine Art
     text: |
-      | Format | Prix |
-      | --- | --- |
-      | A4 | 00 € |
-      | A3 | 00 € |
-      | A2 | 00 € |
-      | A1 | 00 € |
-      | Autre format, au m² | 00 € |
+      | Format | Prix | Délai |
+      | --- | --- | --- |
+      | A4 | 00 € | 00 jours |
+      | A3 | 00 € | 00 jours |
+      | A2 | 00 € | 00 jours |
+      | A1 | 00 € | 00 jours |
+      | Autre format, au m² | 00 € | 00 jours |
 
   - type: TextSection
     variant: variant-b
     title: Fac-similé
     text: |
-      Sur devis, selon l’original et le nombre d’exemplaires.
+      Prix et délai sur devis, selon l’original et le nombre d’exemplaires.
 
   - type: FeaturedItemsSection
     title: Commander
@@ -70,17 +70,6 @@ sections:
         title: 4. Vous recevez
         text: |
           Retrait au labo ou envoi protégé.
-
-  - type: TextSection
-    variant: variant-b
-    title: Délais
-    text: |
-      | Travail | Délai |
-      | --- | --- |
-      | Développement | 00 jours |
-      | Tirage argentique | 00 jours |
-      | Impression Fine Art | 00 jours |
-      | Fac-similé | Sur devis |
 
   - type: TextSection
     variant: variant-b

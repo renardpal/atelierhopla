@@ -6,6 +6,7 @@ import { Link, Social } from '@/components/atoms';
 import ImageBlock from '@/components/molecules/ImageBlock';
 import CloseIcon from '@/components/svgs/close';
 import MenuIcon from '@/components/svgs/menu';
+import { useAriaCurrent } from '@/utils/use-aria-current';
 import HeaderLink from './HeaderLink';
 
 export default function Header(props) {
@@ -169,12 +170,13 @@ function MobileMenu(props) {
 }
 
 function SiteLogoLink({ title, isTitleVisible, logo }) {
+    const ariaCurrent = useAriaCurrent('/');
     if (!(logo || (title && isTitleVisible))) {
         return null;
     }
     return (
         <div className="flex items-center border-r border-current">
-            <Link href="/" className="flex items-center h-full gap-2 p-4 link-fill">
+            <Link href="/" aria-current={ariaCurrent} className="flex items-center h-full gap-2 p-4 link-fill">
                 {logo && <ImageBlock {...logo} className="max-h-12" />}
                 {title && isTitleVisible && <span className="text-base tracking-widest uppercase">{title}</span>}
             </Link>
@@ -187,7 +189,11 @@ function ListOfLinks({ links, inMobileMenu }) {
         <li key={index} className={classNames(inMobileMenu ? 'text-center w-full' : 'inline-flex items-stretch')}>
             <HeaderLink
                 {...link}
-                className={classNames(inMobileMenu ? 'text-xl bottom-shadow-1 hover:bottom-shadow-5' : 'p-4 link-fill')}
+                className={classNames(
+                    inMobileMenu
+                        ? 'text-xl bottom-shadow-1 hover:bottom-shadow-5 aria-[current]:bottom-shadow-5'
+                        : 'p-4 link-fill'
+                )}
             />
         </li>
     ));
