@@ -130,6 +130,11 @@ layer(base);
             @apply no-underline;
         }
 
+        /* Aligne les colonnes d'un tableau à l'autre */
+        th:not(:first-child) {
+            width: 22%;
+        }
+
         :where(h1, h2, h3, h4, h5, h6) {
             font-weight: var(--theme-heading-weight);
             line-height: 1.15;
@@ -156,7 +161,8 @@ layer(base);
     background-size: 100% 0%;
     background-repeat: no-repeat;
 
-    &:hover {
+    &:hover,
+    &[aria-current] {
         @apply text-inverse;
         background-size: 100% 100%;
     }
