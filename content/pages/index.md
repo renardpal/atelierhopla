@@ -42,7 +42,7 @@ sections:
   - type: ContactSheetSection
     title: Réalisations
     text: >-
-      Des tirages d’exposition pour Paolo Roversi et Nyima Marin, et les photographies de Tristan Happel.
+      Des tirages d’exposition pour Paolo Roversi et Nyima Marin, et mes propres photographies.
     action:
       label: Voir toutes les réalisations
       url: /realisations
@@ -67,9 +67,9 @@ sections:
   - type: StatementSection
     title: Le labo
     lead: >-
-      Tristan Happel accompagne les artistes et les auteurs photographes, du choix du papier au dernier tirage.
+      Je suis Tristan Happel. J’accompagne les artistes et les auteurs photographes, du choix du papier au dernier tirage.
     text: >-
-      Diplômé de l’École nationale supérieure Louis-Lumière, il mêle au laboratoire l’argentique, le numérique et
+      Diplômé de l’École nationale supérieure Louis-Lumière, je mêle au laboratoire l’argentique, le numérique et
       les procédés anciens.
     action:
       label: Découvrir le labo
@@ -80,7 +80,7 @@ sections:
     stops: ['Paris', 'Avallon', 'Lyon']
     durations: ['2 h 30', '2 h 30']
     text: >-
-      Hopla Lab s’installe à Avallon, dans l’Yonne, entre Auxerre et Dijon, à la porte du Morvan et à quelques
+      J’installe Hopla Lab à Avallon, dans l’Yonne, entre Auxerre et Dijon, à la porte du Morvan et à quelques
       kilomètres de Vézelay. On y vient en voiture par l’A6, ou en TER depuis la gare de Paris-Bercy.
     actions:
       - label: Préparer votre venue
@@ -90,9 +90,9 @@ sections:
 
   - type: PosterCtaSection
     title: Un tirage, une exposition ?
-    text: Décrivez votre projet, nous revenons vers vous avec un devis.
+    text: Décrivez votre projet, je reviens vers vous avec un devis.
     action:
-      label: Nous écrire
+      label: M’écrire
       url: /contact
     image: /images/favicon.svg
 ---

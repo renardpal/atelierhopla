@@ -43,7 +43,7 @@ sections:
     variant: variant-b
     title: Déjà accrochés
     text: |
-      Tristan Happel a réalisé des tirages d’exposition pour Paolo Roversi, montrés à la Pace/McGill Gallery de New York, et pour Nyima Marin, au festival Planches Contacts de Deauville.
+      J’ai réalisé des tirages d’exposition pour Paolo Roversi, montrés à la Pace/McGill Gallery de New York, et pour Nyima Marin, au festival Planches Contacts de Deauville.
 
       [Voir les réalisations](/realisations/)
 
@@ -58,11 +58,11 @@ sections:
       - le lieu et son éclairage, si vous les connaissez
       - ce dont vous partez : négatifs, fichiers ou originaux
 
-      Le labo s’installe à Avallon, entre Auxerre et Dijon. [Venir depuis Paris, Lyon ou Dijon](/avallon/)
+      J’installe le labo à Avallon, entre Auxerre et Dijon. [Venir depuis Paris, Lyon ou Dijon](/avallon/)
 
   - type: CtaSection
     title: Une exposition en préparation ?
-    text: Donnez-nous la date et les formats, nous revenons vers vous avec un devis.
+    text: Donnez-moi la date et les formats, je reviens vers vous avec un devis.
     actions:
       - type: Button
         label: Demander un devis

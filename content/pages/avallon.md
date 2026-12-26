@@ -18,9 +18,9 @@ sections:
     variant: variant-b
     title: Ouverture
     text: |
-      Hopla Lab s’installe à Avallon. L’adresse et la date d’ouverture seront annoncées ici.
+      J’installe le labo à Avallon. L’adresse et la date d’ouverture seront annoncées ici.
 
-      D’ici là, le labo répond au [06 85 26 59 25](tel:0685265925) et à [contact@hoplalab.fr](mailto:contact@hoplalab.fr). Merci de prendre rendez-vous avant de vous déplacer.
+      D’ici là, vous pouvez me joindre au [06 85 26 59 25](tel:0685265925) et à [contact@hoplalab.fr](mailto:contact@hoplalab.fr). Merci de prendre rendez-vous avant de vous déplacer.
 
   - type: TextSection
     variant: variant-b
@@ -60,10 +60,10 @@ sections:
 
   - type: CtaSection
     title: Prendre rendez-vous
-    text: Dites-nous ce que vous voulez faire tirer.
+    text: Dites-moi ce que vous voulez faire tirer.
     actions:
       - type: Button
-        label: Nous écrire
+        label: M’écrire
         url: /contact
     styles:
       self:

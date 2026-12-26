@@ -61,7 +61,7 @@ sections:
         text: |
           Vos fichiers par lien de téléchargement, vos films par la poste ou au labo.
       - type: FeaturedItem
-        title: 3. Nous tirons
+        title: 3. Je tire
         text: |
           Une épreuve si besoin, puis les tirages après votre accord.
       - type: FeaturedItem
@@ -82,7 +82,7 @@ sections:
     text: Réponse sous 00 jours.
     actions:
       - type: Button
-        label: Nous écrire
+        label: M’écrire
         url: /contact
     styles:
       self:

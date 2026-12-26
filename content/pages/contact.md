@@ -9,7 +9,7 @@ sections:
   - type: HeroSection
     title: Contact
     subtitle: >-
-      Parlez-nous de votre projet.
+      Parlez-moi de votre projet.
     styles:
       self:
         padding: ['pt-16', 'pb-16', 'pl-4', 'pr-4']
@@ -59,7 +59,7 @@ sections:
       subject: Demande de tirage
       confirmation: >-
         Votre message est prêt dans votre messagerie, il reste à l’envoyer. Si rien ne s’est ouvert,
-        écrivez-nous à [contact@hoplalab.fr](mailto:contact@hoplalab.fr).
+        écrivez-moi à [contact@hoplalab.fr](mailto:contact@hoplalab.fr).
     styles:
       self:
         padding: ['pt-12', 'pb-24', 'pl-4', 'pr-4']

@@ -43,7 +43,7 @@ sections:
     variant: variant-b
     title: La recherche
     text: |
-      Tristan Happel étudie les possibilités de rendu des procédés monochromes, en particulier le développement lent (*stand development*). C’était le sujet de son mémoire de fin d’études, consultable sur demande.
+      J’étudie les possibilités de rendu des procédés monochromes, en particulier le développement lent (*stand development*). C’était le sujet de mon mémoire de fin d’études, consultable sur demande.
   - type: TextSection
     variant: variant-b
     title: Papiers

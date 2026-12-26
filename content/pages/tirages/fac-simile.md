@@ -36,7 +36,7 @@ sections:
       - Couleurs neutres, haute définition, respect des textures
       - Pour les musées, les galeries et les éditeurs
 
-      Objets, volumes reliés, phototypes : la méthode de prise de vue s’adapte à chaque original et à son utilisation, avec la plus grande attention portée à ces objets délicats.
+      Objets, volumes reliés, phototypes : j’adapte la prise de vue à chaque original et à son utilisation, avec la plus grande attention portée à ces objets délicats.
 
   - type: TextSection
     variant: variant-b
@@ -44,7 +44,7 @@ sections:
     text: |
       Musées, galeries, éditeurs, archives et collectionneurs, en Bourgogne, à Paris et ailleurs.
 
-      Des reproductions ont été réalisées pour l’essentiel aux Archives diplomatiques du ministère des Affaires étrangères. Un livre reprend de nombreuses prises de vue en studio et numérisations de Tristan Happel : *Archives diplomatiques françaises. Conservation, mémoire, découvertes*, Éditions de La Martinière, octobre 2019.
+      J’ai réalisé l’essentiel de mes reproductions aux Archives diplomatiques du ministère des Affaires étrangères. Un livre reprend de nombreuses prises de vue en studio et numérisations que j’ai réalisées : *Archives diplomatiques françaises. Conservation, mémoire, découvertes*, Éditions de La Martinière, octobre 2019.
 
   - type: TextSection
     variant: variant-b
