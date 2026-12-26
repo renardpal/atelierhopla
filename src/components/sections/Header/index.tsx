@@ -8,12 +8,13 @@ import CloseIcon from '@/components/svgs/close';
 import MenuIcon from '@/components/svgs/menu';
 import { useAriaCurrent } from '@/utils/use-aria-current';
 import HeaderLink from './HeaderLink';
+import LinkWithSubmenu from './LinkWithSubmenu';
 
 export default function Header(props) {
     const { isSticky, styles = {}, ...rest } = props;
     const headerWidth = styles.self?.width ?? 'narrow';
     return (
-        <header className={classNames(isSticky ? 'sticky top-0 z-10' : 'relative', 'border-b border-current')}>
+        <header className={classNames(isSticky ? 'sticky top-0 z-10' : 'relative z-10', 'border-b border-current')}>
             <div
                 className={classNames({
                     'max-w-7xl mx-auto xl:border-x xl:border-current': headerWidth === 'narrow',
@@ -185,18 +186,37 @@ function SiteLogoLink({ title, isTitleVisible, logo }) {
 }
 
 function ListOfLinks({ links, inMobileMenu }) {
-    return links.map((link, index) => (
-        <li key={index} className={classNames(inMobileMenu ? 'text-center w-full' : 'inline-flex items-stretch')}>
-            <HeaderLink
-                {...link}
-                className={classNames(
-                    inMobileMenu
-                        ? 'text-xl bottom-shadow-1 hover:bottom-shadow-5 aria-[current]:bottom-shadow-5'
-                        : 'p-4 link-fill'
+    if (inMobileMenu) {
+        return links.map((link, index) => (
+            <li key={index} className="w-full text-center">
+                <HeaderLink
+                    {...link}
+                    className="text-xl bottom-shadow-1 hover:bottom-shadow-5 aria-[current]:bottom-shadow-5"
+                />
+                {link.links && (
+                    <ul className="mt-4 mb-8 space-y-3">
+                        {link.links.map((subLink) => (
+                            <li key={subLink.url}>
+                                <HeaderLink
+                                    {...subLink}
+                                    className="py-1 hover:bottom-shadow-1 aria-[current]:bottom-shadow-3"
+                                />
+                            </li>
+                        ))}
+                    </ul>
                 )}
-            />
-        </li>
-    ));
+            </li>
+        ));
+    }
+    return links.map((link, index) =>
+        link.links ? (
+            <LinkWithSubmenu key={index} {...link} />
+        ) : (
+            <li key={index} className="inline-flex items-stretch">
+                <HeaderLink {...link} className="p-4 link-fill" />
+            </li>
+        )
+    );
 }
 
 function ListOfSocialLinks({ links, inMobileMenu = false }) {

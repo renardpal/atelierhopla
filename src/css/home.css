@@ -60,7 +60,7 @@
 /* Ouverture */
 
 .poster-hero {
-    --word: min(29vw, 50svh);
+    --word: min(29vw, max(50svh, 20rem));
     position: relative;
     display: grid;
     grid-template-columns: min(23rem, 24vw) 1fr;
