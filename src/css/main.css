@@ -85,6 +85,12 @@ layer(base);
         --text-color-main: var(--theme-on-complementary);
         --text-color-inverse: var(--theme-complementary);
     }
+    :where([data-theme='colors-g']) {
+        --background-color-main: var(--theme-dark);
+        --background-color-inverse: var(--theme-on-dark);
+        --text-color-main: var(--theme-on-dark);
+        --text-color-inverse: var(--theme-dark);
+    }
     :where([data-theme^='colors-']):not([data-theme='colors-f']) {
         @apply bg-main text-main;
     }

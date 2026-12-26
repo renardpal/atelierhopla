@@ -6,7 +6,7 @@ import { mapStylesToClassNames as mapStyles } from '@/utils/map-styles-to-class-
 import Section from '../Section';
 
 export default function CtaSection(props) {
-    const { elementId, colors, backgroundSize, title, text, actions = [], styles = {} } = props;
+    const { elementId, colors = 'colors-d', backgroundSize, title, text, actions = [], styles = {} } = props;
     const sectionFlexDirection = styles.self?.flexDirection ?? 'row';
     const sectionAlign = styles.self?.textAlign ?? 'left';
     return (

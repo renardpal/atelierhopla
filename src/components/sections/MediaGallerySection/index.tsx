@@ -16,7 +16,7 @@ type MediaGalleryItemProps = {
 export default function MediaGallerySection(props) {
     const {
         elementId,
-        colors,
+        colors = 'colors-g',
         title,
         subtitle,
         images = [],

@@ -5,7 +5,6 @@ metaTitle: Labo photo à Avallon, en Bourgogne - Hopla Lab
 metaDescription: >-
   Laboratoire de tirage photo à Avallon, dans l’Yonne : tirage argentique noir et blanc, impression Fine Art,
   fac-similé et tirages d’exposition, à 2 h 30 de Paris.
-headerColors: colors-lime
 shareImage: /images/photos/heningsvoer.jpg
 sections:
   - type: PosterHeroSection
@@ -25,29 +24,20 @@ sections:
     title: Tirages
     items:
       - title: Argentique
-        colors: colors-olive
+        colors: colors-e
         text: Vos négatifs noir et blanc, développés puis tirés à l’agrandisseur.
         tags: ['Développement', 'Agrandisseur', 'Contraste', 'Masquages']
         url: /tirages/argentique
-        image:
-          url: /images/photos/heningsvoer.jpg
-          altText: 'Heningsvoer, Norvège, photographie noir et blanc de Tristan Happel'
       - title: Fine Art
-        colors: colors-paper
+        colors: colors-b
         text: Vos fichiers, imprimés aux encres pigmentaires sur papier beaux-arts.
         tags: ['Mat', 'Baryté', 'Texturé', 'Gestion des couleurs']
         url: /tirages/fine-art
-        image:
-          url: /images/photos/charte-calibration.jpg
-          altText: 'Charte de couleurs servant à calibrer l’impression'
       - title: Fac-similé
-        colors: colors-lilac
+        colors: colors-d
         text: Vos œuvres, archives et livres anciens, reproduits au plus près de l’original.
         tags: ['Dessins', 'Archives', 'Livres', 'Musées']
         url: /tirages/fac-simile
-        image:
-          url: /images/photos/dorure.jpg
-          altText: 'Dorure sur le dos d’un volume relié'
 
   - type: ContactSheetSection
     title: Réalisations
@@ -56,13 +46,11 @@ sections:
     action:
       label: Voir toutes les réalisations
       url: /realisations
-    # `selected: true` entoure l'image au crayon gras, comme sur une vraie planche-contact.
     images:
       - url: /images/photos/crimee.jpg
         caption: 'Crimée, Ukraine'
       - url: /images/photos/florence.jpg
         caption: 'Florence, Italie'
-        selected: true
       - url: /images/photos/paolo-roversi-exposition.jpg
         caption: 'Exposition Paolo Roversi, New York'
       - url: /images/photos/tokyo.jpg
@@ -73,7 +61,6 @@ sections:
         caption: 'Manufacture de Sèvres'
       - url: /images/photos/hushinish.jpg
         caption: 'Hushinish, Écosse'
-        selected: true
       - url: /images/photos/meteores.jpg
         caption: 'Météores, Grèce'
 

@@ -5,9 +5,6 @@ metaTitle: Venir au labo photo d’Avallon depuis Paris - Hopla Lab
 metaDescription: >-
   Venir chez Hopla Lab à Avallon, dans l’Yonne : TER depuis Paris-Bercy, A6 depuis Paris, Lyon ou Dijon. Et
   comment faire tirer vos photos à distance.
-backgroundImage:
-  type: BackgroundImage
-  url: /images/bg1.jpg
 sections:
   - type: HeroSection
     title: Venir au labo à Avallon
@@ -15,7 +12,7 @@ sections:
       Un laboratoire de tirage photo dans l’Yonne, à 2 h 30 de Paris.
     styles:
       self:
-        padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
+        padding: ['pt-16', 'pb-16', 'pl-4', 'pr-4']
 
   - type: TextSection
     variant: variant-b

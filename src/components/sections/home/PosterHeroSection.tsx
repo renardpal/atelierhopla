@@ -4,7 +4,7 @@ import { assetUrl } from '@/utils/asset-url';
 export default function PosterHeroSection({ title, subtitle, image, actions = [] }) {
     const [firstWord, secondWord] = title;
     return (
-        <section className="poster-hero" data-theme="colors-lime">
+        <section className="poster-hero" data-theme="colors-c">
             <h1>
                 <span>{firstWord}</span> <span>{secondWord}</span>
             </h1>

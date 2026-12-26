@@ -5,9 +5,6 @@ title: Tarifs et commande
 noindex: true
 metaDescription: >-
   Formats, tarifs, délais et envoi de vos fichiers ou films chez Hopla Lab.
-backgroundImage:
-  type: BackgroundImage
-  url: /images/bg1.jpg
 sections:
   - type: HeroSection
     title: Tarifs et commande
@@ -15,7 +12,7 @@ sections:
       Les prix et délais affichés sont provisoires.
     styles:
       self:
-        padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
+        padding: ['pt-16', 'pb-16', 'pl-4', 'pr-4']
 
   - type: TextSection
     variant: variant-b
@@ -49,6 +46,7 @@ sections:
       Sur devis, selon l’original et le nombre d’exemplaires.
 
   - type: FeaturedItemsSection
+    colors: colors-e
     title: Commander
     columns: 4
     spacingX: 48

@@ -20,7 +20,6 @@ export default function ContactSheetSection({ title, text, action, images = [] }
                         <figure>
                             <div className="contact-sheet-frame">
                                 <img src={assetUrl(image.url)} alt={image.caption} loading="lazy" />
-                                {image.selected && <GreasePencilCircle />}
                             </div>
                             <figcaption>
                                 <span aria-hidden="true">{index + 1}</span> {image.caption}
@@ -30,13 +29,5 @@ export default function ContactSheetSection({ title, text, action, images = [] }
                 ))}
             </ul>
         </section>
-    );
-}
-
-function GreasePencilCircle() {
-    return (
-        <svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M212 17C120-6 14 20 9 96c-5 74 96 100 172 91 74-9 118-48 109-101C281 34 196 6 96 27" />
-        </svg>
     );
 }

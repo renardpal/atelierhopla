@@ -4,9 +4,6 @@ title: Mentions légales
 noindex: true
 metaDescription: >-
   Mentions légales du site Hopla Lab.
-backgroundImage:
-  type: BackgroundImage
-  url: /images/bg1.jpg
 sections:
   - type: HeroSection
     title: Mentions légales
@@ -14,7 +11,7 @@ sections:
       Page provisoire, à compléter avant la mise en ligne.
     styles:
       self:
-        padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
+        padding: ['pt-16', 'pb-16', 'pl-4', 'pr-4']
 
   - type: TextSection
     variant: variant-b
