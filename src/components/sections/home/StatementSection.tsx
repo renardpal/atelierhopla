@@ -2,7 +2,7 @@ import { Link } from '@/components/atoms';
 
 export default function StatementSection({ title, lead, text, action }) {
     return (
-        <section className="statement" data-theme="colors-b">
+        <section className="statement" data-theme="colors-paper">
             <div className="home-inner">
                 <h2>{title}</h2>
                 <p className="statement-lead">{lead}</p>

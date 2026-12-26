@@ -2,7 +2,7 @@ import { Link } from '@/components/atoms';
 
 export default function RouteSection({ title, stops, durations, text, actions = [] }) {
     return (
-        <section className="route" data-theme="colors-c">
+        <section className="route" data-theme="colors-olive">
             <div className="home-inner">
                 <h2>{title}</h2>
                 <ol>

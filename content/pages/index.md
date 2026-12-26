@@ -5,7 +5,7 @@ metaTitle: Labo photo à Avallon, en Bourgogne - Hopla Lab
 metaDescription: >-
   Laboratoire de tirage photo à Avallon, dans l’Yonne : tirage argentique noir et blanc, impression Fine Art,
   fac-similé et tirages d’exposition, à 2 h 30 de Paris.
-headerColors: colors-c
+headerColors: colors-lime
 shareImage: /images/photos/heningsvoer.jpg
 sections:
   - type: PosterHeroSection
@@ -25,7 +25,7 @@ sections:
     title: Tirages
     items:
       - title: Argentique
-        colors: colors-d
+        colors: colors-olive
         text: Vos négatifs noir et blanc, développés puis tirés à l’agrandisseur.
         tags: ['Développement', 'Agrandisseur', 'Contraste', 'Masquages']
         url: /tirages/argentique
@@ -33,7 +33,7 @@ sections:
           url: /images/photos/heningsvoer.jpg
           altText: 'Heningsvoer, Norvège, photographie noir et blanc de Tristan Happel'
       - title: Fine Art
-        colors: colors-b
+        colors: colors-paper
         text: Vos fichiers, imprimés aux encres pigmentaires sur papier beaux-arts.
         tags: ['Mat', 'Baryté', 'Texturé', 'Gestion des couleurs']
         url: /tirages/fine-art
@@ -41,7 +41,7 @@ sections:
           url: /images/photos/charte-calibration.jpg
           altText: 'Charte de couleurs servant à calibrer l’impression'
       - title: Fac-similé
-        colors: colors-c
+        colors: colors-lilac
         text: Vos œuvres, archives et livres anciens, reproduits au plus près de l’original.
         tags: ['Dessins', 'Archives', 'Livres', 'Musées']
         url: /tirages/fac-simile

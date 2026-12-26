@@ -1,4 +1,37 @@
-/* Page d'accueil : grands aplats aux couleurs de la charte (content/data/style.json). */
+/* Page d'accueil : grands aplats dans des teintes tirées du logo, du bleu nuit à l'olive. */
+
+:root {
+    --home-night: #1b1464;
+    --home-olive: #3c4418;
+    --home-lime: #cdd39a;
+    --home-lilac: #cbc6e3;
+    --home-paper: #f4f3ea;
+    --home-black: #15150f;
+}
+:where([data-theme='colors-lime']) {
+    --background-color-main: var(--home-lime);
+    --background-color-inverse: var(--home-night);
+    --text-color-main: var(--home-night);
+    --text-color-inverse: var(--home-lime);
+}
+:where([data-theme='colors-olive']) {
+    --background-color-main: var(--home-olive);
+    --background-color-inverse: var(--home-paper);
+    --text-color-main: var(--home-paper);
+    --text-color-inverse: var(--home-olive);
+}
+:where([data-theme='colors-lilac']) {
+    --background-color-main: var(--home-lilac);
+    --background-color-inverse: var(--home-night);
+    --text-color-main: var(--home-night);
+    --text-color-inverse: var(--home-lilac);
+}
+:where([data-theme='colors-paper']) {
+    --background-color-main: var(--home-paper);
+    --background-color-inverse: var(--home-night);
+    --text-color-main: var(--home-night);
+    --text-color-inverse: var(--home-paper);
+}
 
 .home-inner {
     width: 100%;
@@ -19,9 +52,9 @@
     font-size: 1.125rem;
     font-weight: 500;
     line-height: 1.2;
-    color: var(--theme-on-secondary);
-    background: var(--theme-secondary);
-    border: 2px solid var(--theme-secondary);
+    color: var(--text-color-inverse);
+    background: var(--background-color-inverse);
+    border: 2px solid var(--background-color-inverse);
     transition:
         color 0.15s,
         background-color 0.15s;
@@ -31,11 +64,13 @@
     background: none;
     border-color: currentColor;
 }
-.home-button:hover,
+.home-button:hover {
+    color: inherit;
+    background: none;
+}
 .home-button + .home-button:hover {
-    color: var(--theme-on-light);
-    background: var(--theme-on-dark);
-    border-color: var(--theme-on-dark);
+    color: var(--text-color-inverse);
+    background: var(--background-color-inverse);
 }
 
 .home-link {
@@ -170,8 +205,8 @@
 
 .contact-sheet {
     padding-block: clamp(4rem, 8vw, 8rem) clamp(3rem, 6vw, 6rem);
-    color: var(--theme-on-dark);
-    background: var(--theme-dark);
+    color: var(--home-paper);
+    background: var(--home-black);
 }
 .contact-sheet h2,
 .route h2,
@@ -219,7 +254,7 @@
     height: 110%;
     overflow: visible;
     fill: none;
-    stroke: var(--theme-secondary);
+    stroke: var(--home-lime);
     stroke-width: 6px;
     stroke-linecap: round;
 }
@@ -237,7 +272,7 @@
 .contact-sheet figcaption span {
     margin-right: 0.4rem;
     font-weight: 700;
-    color: var(--theme-secondary);
+    color: var(--home-lime);
 }
 
 /* Le labo */
@@ -294,7 +329,7 @@
     width: 1.25rem;
     height: 1.25rem;
     content: '';
-    background: var(--theme-on-primary);
+    background: currentColor;
     border-radius: 50%;
 }
 .route li:not(:last-child)::after {
@@ -310,7 +345,7 @@
     top: -0.625rem;
     width: 2.5rem;
     height: 2.5rem;
-    background: var(--theme-secondary);
+    background: var(--home-lime);
 }
 .route strong {
     font-family: var(--font-heading);
@@ -355,16 +390,6 @@
     margin: 1.5rem 0 2rem;
     font-size: 1.25rem;
     line-height: 1.45;
-}
-.poster-cta .home-button {
-    color: var(--theme-on-dark);
-    background: var(--theme-dark);
-    border-color: var(--theme-dark);
-}
-.poster-cta .home-button:hover {
-    color: var(--theme-on-light);
-    background: var(--theme-on-dark);
-    border-color: var(--theme-on-dark);
 }
 .poster-cta img {
     position: absolute;
