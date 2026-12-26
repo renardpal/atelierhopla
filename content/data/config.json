@@ -32,7 +32,24 @@
             {
                 "type": "Link",
                 "label": "Tirages",
-                "url": "/tirages"
+                "url": "/tirages",
+                "links": [
+                    {
+                        "type": "Link",
+                        "label": "Argentique",
+                        "url": "/tirages/argentique"
+                    },
+                    {
+                        "type": "Link",
+                        "label": "Fine Art",
+                        "url": "/tirages/fine-art"
+                    },
+                    {
+                        "type": "Link",
+                        "label": "Fac-similé",
+                        "url": "/tirages/fac-simile"
+                    }
+                ]
             },
             {
                 "type": "Link",
