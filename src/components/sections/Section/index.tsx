@@ -6,7 +6,7 @@ import { mapStylesToClassNames as mapStyles } from '@/utils/map-styles-to-class-
 type SectionProps = React.PropsWithChildren<{
     type?: string;
     elementId?: string;
-    colors?: 'colors-a' | 'colors-b' | 'colors-c' | 'colors-d' | 'colors-e' | 'colors-f';
+    colors?: 'colors-a' | 'colors-b' | 'colors-c' | 'colors-d' | 'colors-e' | 'colors-f' | 'colors-g';
     backgroundSize?: 'full' | 'inset';
     styles?: any;
 }>;

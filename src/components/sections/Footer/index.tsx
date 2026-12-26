@@ -7,9 +7,9 @@ export default function Footer(props) {
     const { primaryLinks = [], contacts, copyrightText, styles = {} } = props;
     const footerWidth = styles.self?.width ?? 'narrow';
     return (
-        <footer className={classNames('relative', styles.self?.padding ?? 'py-16 px-4')}>
+        <footer data-theme="colors-e" className={classNames('relative', styles.self?.padding ?? 'py-16 px-4')}>
             <div
-                className={classNames('border-t-2 border-current pt-8', {
+                className={classNames({
                     'max-w-7xl mx-auto': footerWidth === 'narrow',
                     'max-w-8xl mx-auto': footerWidth === 'wide'
                 })}

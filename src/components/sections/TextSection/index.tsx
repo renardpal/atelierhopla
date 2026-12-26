@@ -42,7 +42,12 @@ function TextOneCol(props) {
 function TextTwoCol(props) {
     const { title, subtitle, text, align } = props;
     return (
-        <div className={classNames('flex flex-wrap gap-6', mapStyles({ textAlign: align }))}>
+        <div
+            className={classNames(
+                'flex flex-wrap gap-6 pt-6 border-t-2 border-current',
+                mapStyles({ textAlign: align })
+            )}
+        >
             {(title || subtitle) && (
                 <div className={classNames('w-full', { 'lg:flex-1': text })}>
                     {title && <h2 className="text-4xl sm:text-5xl">{title}</h2>}

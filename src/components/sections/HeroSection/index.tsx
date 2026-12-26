@@ -7,7 +7,17 @@ import { mapStylesToClassNames as mapStyles } from '@/utils/map-styles-to-class-
 import Section from '../Section';
 
 export default function Component(props) {
-    const { elementId, colors, backgroundSize, title, subtitle, text, media, actions = [], styles = {} } = props;
+    const {
+        elementId,
+        colors = 'colors-c',
+        backgroundSize,
+        title,
+        subtitle,
+        text,
+        media,
+        actions = [],
+        styles = {}
+    } = props;
     const sectionFlexDirection = styles.self?.flexDirection ?? 'row';
     const sectionAlign = styles.self?.textAlign ?? 'left';
 
@@ -18,7 +28,9 @@ export default function Component(props) {
                     {/* 🔹 LOGO / MEDIA EN HAUT */}
                     {media && <HeroMedia media={media} />}
 
-                    {title && <h1 className="text-5xl sm:text-6xl mt-6">{title}</h1>}
+                    {title && (
+                        <h1 className="text-5xl font-extrabold tracking-tight sm:text-7xl lg:text-8xl">{title}</h1>
+                    )}
 
                     {subtitle && <p className={classNames('text-xl sm:text-2xl', { 'mt-4': title })}>{subtitle}</p>}
 

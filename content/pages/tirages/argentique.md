@@ -6,9 +6,6 @@ service: Développement et tirage argentique noir et blanc
 metaDescription: >-
   Développement de films noir et blanc et tirage argentique à l’agrandisseur par Tristan Happel, tireur en
   Bourgogne. Contraste, densités et masquages sur mesure.
-backgroundImage:
-  type: BackgroundImage
-  url: /images/bg1.jpg
 sections:
   - type: HeroSection
     title: Tirage argentique
@@ -16,7 +13,7 @@ sections:
       Développement et tirage noir et blanc à l’agrandisseur, en Bourgogne.
     styles:
       self:
-        padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
+        padding: ['pt-16', 'pb-16', 'pl-4', 'pr-4']
 
   - type: MediaGallerySection
     columns: 2

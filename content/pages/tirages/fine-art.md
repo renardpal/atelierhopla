@@ -6,9 +6,6 @@ service: Impression pigmentaire Fine Art
 metaDescription: >-
   Impression pigmentaire sur papiers beaux-arts mats, barytés ou texturés, avec une gestion précise des
   couleurs. Laboratoire de tirage Fine Art en Bourgogne.
-backgroundImage:
-  type: BackgroundImage
-  url: /images/bg1.jpg
 sections:
   - type: HeroSection
     title: Tirage Fine Art
@@ -16,7 +13,7 @@ sections:
       Impression pigmentaire sur papiers beaux-arts, en Bourgogne.
     styles:
       self:
-        padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
+        padding: ['pt-16', 'pb-16', 'pl-4', 'pr-4']
 
   - type: MediaGallerySection
     columns: 2

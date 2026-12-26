@@ -24,7 +24,9 @@ export default function Action(props) {
     if (type === 'Button') {
         label ? baseClasses.push('py-4 px-5') : baseClasses.push('p-4');
         style === 'secondary' && baseClasses.push('rounded-full');
-        baseClasses.push('border-2 border-current hover:bottom-shadow-6 hover:-translate-y-1.5');
+        baseClasses.push(
+            'border-2 border-current bg-inverse text-inverse hover:bg-transparent hover:text-main font-medium'
+        );
     } else {
         baseClasses.push('uppercase bottom-shadow-1 hover:bottom-shadow-5');
     }

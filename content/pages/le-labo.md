@@ -5,9 +5,6 @@ metaTitle: Tristan Happel, tireur photo en Bourgogne - Hopla Lab
 metaDescription: >-
   Tristan Happel, tireur diplômé de l’École Louis-Lumière, accompagne artistes, photographes et musées. Son
   laboratoire de tirage s’installe à Avallon, dans l’Yonne.
-backgroundImage:
-  type: BackgroundImage
-  url: /images/bg1.jpg
 sections:
   - type: HeroSection
     title: Le labo
@@ -15,7 +12,7 @@ sections:
       Un laboratoire de tirage photo qui s’installe à Avallon, en Bourgogne.
     styles:
       self:
-        padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
+        padding: ['pt-16', 'pb-16', 'pl-4', 'pr-4']
 
   - type: MediaGallerySection
     columns: 2

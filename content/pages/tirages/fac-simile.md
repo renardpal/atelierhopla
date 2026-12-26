@@ -6,9 +6,6 @@ service: Fac-similé et reproduction d’œuvres et d’archives
 metaDescription: >-
   Fac-similé et reproduction fidèle d’œuvres, de dessins, d’archives et de livres anciens pour les musées,
   archives, galeries et éditeurs, en Bourgogne et à Paris.
-backgroundImage:
-  type: BackgroundImage
-  url: /images/bg1.jpg
 sections:
   - type: HeroSection
     title: Fac-similé et reproduction d’œuvres
@@ -16,7 +13,7 @@ sections:
       Reproduire une œuvre ou une archive au plus près de l’original.
     styles:
       self:
-        padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
+        padding: ['pt-16', 'pb-16', 'pl-4', 'pr-4']
 
   - type: MediaGallerySection
     columns: 2

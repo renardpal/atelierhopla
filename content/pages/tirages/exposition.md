@@ -6,9 +6,6 @@ service: Tirages d’exposition
 metaDescription: >-
   Tirages d’exposition argentiques et Fine Art pour photographes, galeries, festivals et musées. Hopla Lab,
   laboratoire de tirage à Avallon, en Bourgogne.
-backgroundImage:
-  type: BackgroundImage
-  url: /images/bg1.jpg
 sections:
   - type: HeroSection
     title: Tirages d’exposition
@@ -16,7 +13,7 @@ sections:
       Pour les photographes, les galeries, les festivals et les musées, en Bourgogne et ailleurs.
     styles:
       self:
-        padding: ['pt-16', 'pb-8', 'pl-4', 'pr-4']
+        padding: ['pt-16', 'pb-16', 'pl-4', 'pr-4']
 
   - type: MediaGallerySection
     columns: 2
